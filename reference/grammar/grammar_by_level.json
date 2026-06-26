@@ -1,0 +1,2987 @@
+{
+  "N5": [
+    {
+      "id": "arimasu-existence-inanimate",
+      "pattern": "Place に Noun が あります",
+      "meaning_en": "there is / exists (for inanimate things)"
+    },
+    {
+      "id": "counter-en-money",
+      "pattern": "Number + 円",
+      "meaning_en": "yen (Japanese currency counter)"
+    },
+    {
+      "id": "counter-fun-minute",
+      "pattern": "Number + 分",
+      "meaning_en": "minute (time / duration counter)"
+    },
+    {
+      "id": "counter-hon-long",
+      "pattern": "Number + 本",
+      "meaning_en": "counter for long, thin objects"
+    },
+    {
+      "id": "counter-ji-oclock",
+      "pattern": "Number + 時",
+      "meaning_en": "o'clock (hour counter)"
+    },
+    {
+      "id": "counter-mai-flat",
+      "pattern": "Number + 枚",
+      "meaning_en": "counter for flat, thin objects"
+    },
+    {
+      "id": "counter-people-nin",
+      "pattern": "Number + 人 (にん)",
+      "meaning_en": "counter for people"
+    },
+    {
+      "id": "counter-sai-age",
+      "pattern": "Number + 歳 / 才",
+      "meaning_en": "year of age (age counter)"
+    },
+    {
+      "id": "counter-tsu",
+      "pattern": "Number + つ",
+      "meaning_en": "general-purpose counter for small things (one, two, three…)"
+    },
+    {
+      "id": "da-plain-copula",
+      "pattern": "Noun + だ",
+      "meaning_en": "is / am / are (plain copula)"
+    },
+    {
+      "id": "dake-only-basic",
+      "pattern": "Noun (or number + counter) + だけ",
+      "meaning_en": "only / just (basic noun restriction)"
+    },
+    {
+      "id": "deshita-past-polite-copula",
+      "pattern": "Noun + でした",
+      "meaning_en": "was / were (polite past copula)"
+    },
+    {
+      "id": "desu-polite-copula",
+      "pattern": "Noun + です",
+      "meaning_en": "is / am / are (polite copula)"
+    },
+    {
+      "id": "dewa-arimasen-negative-polite-copula",
+      "pattern": "Noun + ではありません",
+      "meaning_en": "is not / am not / are not (polite negative copula)"
+    },
+    {
+      "id": "ga-hoshii-wanting-thing",
+      "pattern": "Noun + が + ほしい(です)",
+      "meaning_en": "want (a thing) — for the speaker's own desire"
+    },
+    {
+      "id": "hou-ga-comparative",
+      "pattern": "A のほうが B より + adjective",
+      "meaning_en": "A is more ___ than B (comparative)"
+    },
+    {
+      "id": "i-adj-adverbial-ku",
+      "pattern": "i-adjective stem + く (+ verb)",
+      "meaning_en": "adverbial form of i-adjectives"
+    },
+    {
+      "id": "i-adj-desu-politeness",
+      "pattern": "i-adjective + です",
+      "meaning_en": "polite ending for i-adjective predicates"
+    },
+    {
+      "id": "i-adj-te-joining-kute",
+      "pattern": "i-adjective stem + くて",
+      "meaning_en": "te-form of i-adjectives (joining / causal)"
+    },
+    {
+      "id": "i-adjective-negative",
+      "pattern": "い-adjective stem + くない / くありません",
+      "meaning_en": "い-adjective negative (is not ___)"
+    },
+    {
+      "id": "i-adjective-nonpast",
+      "pattern": "い-adjective + (です)",
+      "meaning_en": "い-adjective non-past (affirmative)"
+    },
+    {
+      "id": "i-adjective-past",
+      "pattern": "い-adjective stem + かった(です)",
+      "meaning_en": "い-adjective past (was ___)"
+    },
+    {
+      "id": "ichiban-superlative",
+      "pattern": "一番 + adjective",
+      "meaning_en": "the most / the best (superlative)"
+    },
+    {
+      "id": "ikura-how-much",
+      "pattern": "いくら",
+      "meaning_en": "how much (price / quantity)"
+    },
+    {
+      "id": "ikutsu-how-many",
+      "pattern": "いくつ (+ optional counter-specific form)",
+      "meaning_en": "how many / how old"
+    },
+    {
+      "id": "imasu-existence-animate",
+      "pattern": "Place に Animate が います",
+      "meaning_en": "there is / exists (for animate beings: people and animals)"
+    },
+    {
+      "id": "issho-ni-together",
+      "pattern": "Noun + と + 一緒に",
+      "meaning_en": "together with"
+    },
+    {
+      "id": "jikan-time-duration",
+      "pattern": "Number + 時間",
+      "meaning_en": "hour (duration counter)"
+    },
+    {
+      "id": "kara-cause",
+      "pattern": "Plain or polite form + から",
+      "meaning_en": "because / since ___"
+    },
+    {
+      "id": "koko-soko-asoko-doko",
+      "pattern": "ここ / そこ / あそこ / どこ",
+      "meaning_en": "here / there / over there / where (place demonstratives)"
+    },
+    {
+      "id": "kono-sono-ano-dono-attributive",
+      "pattern": "この / その / あの / どの + Noun",
+      "meaning_en": "this / that / that ___ over there / which ___ (attributive demonstratives)"
+    },
+    {
+      "id": "kore-sore-are-demonstratives",
+      "pattern": "これ / それ / あれ / どれ",
+      "meaning_en": "this / that / that over there / which (pronominal demonstratives)"
+    },
+    {
+      "id": "location-nouns-ue-shita",
+      "pattern": "Noun + の + 上/下/中/前/後ろ/横/隣/間 + (に/で/へ)",
+      "meaning_en": "location relative to a reference (above, below, inside, in front, behind, next to)"
+    },
+    {
+      "id": "mada-not-yet",
+      "pattern": "まだ + Verb-ていない / まだ + Verb-ている",
+      "meaning_en": "not yet / still"
+    },
+    {
+      "id": "mai-every-prefix",
+      "pattern": "毎 + time noun",
+      "meaning_en": "every / each (time period)"
+    },
+    {
+      "id": "masen-polite-negative-verb",
+      "pattern": "Verb stem + ません",
+      "meaning_en": "polite non-past negative verb ending"
+    },
+    {
+      "id": "masendeshita-polite-past-negative-verb",
+      "pattern": "Verb stem + ませんでした",
+      "meaning_en": "polite past negative verb ending"
+    },
+    {
+      "id": "masenka-invitation",
+      "pattern": "Verb stem + ませんか",
+      "meaning_en": "won't you...? / would you like to...? (invitation)"
+    },
+    {
+      "id": "mashita-polite-past-verb",
+      "pattern": "Verb stem + ました",
+      "meaning_en": "polite past verb ending"
+    },
+    {
+      "id": "mashou-ka-invitation",
+      "pattern": "Verb stem + ましょうか",
+      "meaning_en": "shall we ___? (invitation); shall I ___? (offer)"
+    },
+    {
+      "id": "mashou-volitional",
+      "pattern": "Verb stem + ましょう",
+      "meaning_en": "let's ___ (polite volitional)"
+    },
+    {
+      "id": "masu-polite-verb",
+      "pattern": "Verb stem + ます",
+      "meaning_en": "polite non-past verb ending"
+    },
+    {
+      "id": "mo-mo-both",
+      "pattern": "Noun + も + Noun + も",
+      "meaning_en": "both X and Y / neither X nor Y"
+    },
+    {
+      "id": "mou-ta-already",
+      "pattern": "もう + Verb-た / ました",
+      "meaning_en": "already did"
+    },
+    {
+      "id": "na-adj-adverbial-ni",
+      "pattern": "na-adjective root + に (+ verb)",
+      "meaning_en": "adverbial form of na-adjectives"
+    },
+    {
+      "id": "na-adj-te-joining-de",
+      "pattern": "na-adjective / noun + で",
+      "meaning_en": "te-form of na-adjectives and nouns (joining / causal)"
+    },
+    {
+      "id": "na-adjective-attributive",
+      "pattern": "な-adjective + な + Noun",
+      "meaning_en": "な-adjective modifying a noun directly"
+    },
+    {
+      "id": "na-adjective-negative",
+      "pattern": "な-adjective + ではありません / じゃない",
+      "meaning_en": "な-adjective negative"
+    },
+    {
+      "id": "na-adjective-nonpast",
+      "pattern": "な-adjective + です / だ",
+      "meaning_en": "な-adjective non-past"
+    },
+    {
+      "id": "na-adjective-past",
+      "pattern": "な-adjective + でした / だった",
+      "meaning_en": "な-adjective past"
+    },
+    {
+      "id": "nai-de-kudasai",
+      "pattern": "Verb-ない + でください",
+      "meaning_en": "please do not ___ (polite negative request)"
+    },
+    {
+      "id": "nai-form",
+      "pattern": "Verb-ない",
+      "meaning_en": "plain (casual) negative verb form"
+    },
+    {
+      "id": "nanji-what-time",
+      "pattern": "何時 (+ optional 〜分)",
+      "meaning_en": "what time / when (specific clock time)"
+    },
+    {
+      "id": "nanyoubi-day-of-week",
+      "pattern": "何曜日 / 曜日 system",
+      "meaning_en": "what day of the week / days of the week"
+    },
+    {
+      "id": "particle-de-means",
+      "pattern": "X + で",
+      "meaning_en": "marks the means, tool, or location of an action"
+    },
+    {
+      "id": "particle-e-direction",
+      "pattern": "X + へ",
+      "meaning_en": "marks direction of movement (pronounced 'e')"
+    },
+    {
+      "id": "particle-ga-subject",
+      "pattern": "X + が",
+      "meaning_en": "marks the grammatical subject; introduces new information"
+    },
+    {
+      "id": "particle-ka-question",
+      "pattern": "Sentence + か",
+      "meaning_en": "marks a sentence as a question"
+    },
+    {
+      "id": "particle-kara-from",
+      "pattern": "X + から",
+      "meaning_en": "marks the starting point: from (place/time)"
+    },
+    {
+      "id": "particle-made-until",
+      "pattern": "X + まで",
+      "meaning_en": "marks the endpoint: until / as far as"
+    },
+    {
+      "id": "particle-mo-also",
+      "pattern": "X + も",
+      "meaning_en": "also / too / as well"
+    },
+    {
+      "id": "particle-ne-seeking-agreement",
+      "pattern": "Sentence + ね",
+      "meaning_en": "right? / isn't it? (seeking agreement or confirming shared knowledge)"
+    },
+    {
+      "id": "particle-ni-target",
+      "pattern": "X + に",
+      "meaning_en": "marks target, destination, location of existence, or time"
+    },
+    {
+      "id": "particle-no-possession",
+      "pattern": "X + の + Y",
+      "meaning_en": "marks possession; modifies a noun with another noun"
+    },
+    {
+      "id": "particle-o-object",
+      "pattern": "X + を",
+      "meaning_en": "marks the direct object of a transitive verb"
+    },
+    {
+      "id": "particle-to-and-with",
+      "pattern": "X と Y",
+      "meaning_en": "and (exhaustive listing); with (accompanying person/thing)"
+    },
+    {
+      "id": "particle-wa-topic",
+      "pattern": "X + は",
+      "meaning_en": "marks the topic of a sentence (pronounced 'wa')"
+    },
+    {
+      "id": "particle-ya-non-exhaustive",
+      "pattern": "X や Y (など)",
+      "meaning_en": "X and Y (and so on) — non-exhaustive listing"
+    },
+    {
+      "id": "particle-yo-emphasis",
+      "pattern": "Sentence + よ",
+      "meaning_en": "I'm telling you / emphasis; informs the listener of new information"
+    },
+    {
+      "id": "question-words-basic",
+      "pattern": "何 / 誰 / どこ / いつ / どう / どうして",
+      "meaning_en": "basic interrogatives: what / who / where / when / how / why"
+    },
+    {
+      "id": "ta-form",
+      "pattern": "Verb-た",
+      "meaning_en": "plain (casual) past verb form"
+    },
+    {
+      "id": "tai-desire",
+      "pattern": "Verb stem + たい",
+      "meaning_en": "want to ___ (speaker's own desire)"
+    },
+    {
+      "id": "te-form-basic",
+      "pattern": "Verb-て",
+      "meaning_en": "connecting form (basis for many compound constructions)"
+    },
+    {
+      "id": "te-imasu-progressive",
+      "pattern": "Verb-て + います",
+      "meaning_en": "be doing (progressive); be in the state of having done (resultant state)"
+    },
+    {
+      "id": "te-kudasai-request",
+      "pattern": "Verb-て + ください",
+      "meaning_en": "please do (polite request)"
+    },
+    {
+      "id": "to-exhaustive-listing",
+      "pattern": "Noun + と + Noun",
+      "meaning_en": "X and Y (exhaustive listing of nouns)"
+    },
+    {
+      "id": "toki-ni-when-basic",
+      "pattern": "V plain / i-adj / na-adj な / noun の + とき(に)",
+      "meaning_en": "when / at the time of"
+    }
+  ],
+  "N4": [
+    {
+      "id": "ageru-give-outward",
+      "pattern": "Giver が Receiver に Object を あげる",
+      "meaning_en": "to give (outward, from in-group to out-group)"
+    },
+    {
+      "id": "ato-de-after-doing",
+      "pattern": "V-た form / noun + の + 後で",
+      "meaning_en": "after doing X / after X"
+    },
+    {
+      "id": "ba-ai-in-case",
+      "pattern": "V plain / i-adj / na-adj な / noun の + 場合(は)",
+      "meaning_en": "in the case of / in the event that / if"
+    },
+    {
+      "id": "ba-conditional",
+      "pattern": "Verb → ば form",
+      "meaning_en": "if ___ (general/hypothetical conditional)"
+    },
+    {
+      "id": "ba-ii-should",
+      "pattern": "Verb ば-form + いい",
+      "meaning_en": "should / just need to / it'd be good if"
+    },
+    {
+      "id": "causative-form",
+      "pattern": "Verb → causative form",
+      "meaning_en": "make / let someone do something"
+    },
+    {
+      "id": "dakara-so",
+      "pattern": "だから (sentence-initial)",
+      "meaning_en": "so / therefore / that's why"
+    },
+    {
+      "id": "darou-deshou-conjecture",
+      "pattern": "Plain form + だろう / でしょう",
+      "meaning_en": "probably / I guess / it will probably be"
+    },
+    {
+      "id": "demo-noun-even",
+      "pattern": "Noun + でも",
+      "meaning_en": "even (a) / or something (casual suggestion)"
+    },
+    {
+      "id": "ga-dekiru",
+      "pattern": "Noun + が + できる",
+      "meaning_en": "can do / is possible (object takes が, not を)"
+    },
+    {
+      "id": "ga-kedo-although",
+      "pattern": "Clause + が / けど / けれども",
+      "meaning_en": "but / although / however"
+    },
+    {
+      "id": "ga-kikoeru-mieru",
+      "pattern": "Noun + が + 聞こえる / 見える",
+      "meaning_en": "is audible / is visible (spontaneous perception; object takes が)"
+    },
+    {
+      "id": "ga-suki-kirai",
+      "pattern": "Noun + が + 好き / 嫌い",
+      "meaning_en": "like / dislike (object takes が, not を)"
+    },
+    {
+      "id": "ga-wakaru",
+      "pattern": "Noun + が + わかる",
+      "meaning_en": "understand (object takes が, not を)"
+    },
+    {
+      "id": "garu-third-person-emotion",
+      "pattern": "i-adj stem / 〜たい stem + がる",
+      "meaning_en": "show signs of / appear to feel (third-person emotion)"
+    },
+    {
+      "id": "goran-ni-naru-honorific",
+      "pattern": "ご覧になる (honorific of 見る)",
+      "meaning_en": "(honorific) to see / to look at"
+    },
+    {
+      "id": "hajimeru-auxiliary",
+      "pattern": "Verb stem + 始める",
+      "meaning_en": "begin to ___ / start ___ing"
+    },
+    {
+      "id": "hazu-datta-was-supposed",
+      "pattern": "V plain / i-adj / noun の / na-adj な + はずだった",
+      "meaning_en": "was supposed to / should have been"
+    },
+    {
+      "id": "hazu-expected",
+      "pattern": "Plain form + はず",
+      "meaning_en": "should be / ought to be / is expected to"
+    },
+    {
+      "id": "humble-o-suru",
+      "pattern": "お + V ます-stem + する (or ご + Sino-Japanese noun + する)",
+      "meaning_en": "humble form: I will do X (for a superior)"
+    },
+    {
+      "id": "irassharu-honorific",
+      "pattern": "いらっしゃる (honorific of 行く / 来る / いる)",
+      "meaning_en": "(honorific) to go / to come / to be (at a place)"
+    },
+    {
+      "id": "itadaku-humble-verb",
+      "pattern": "いただく (humble of もらう / 食べる / 飲む)",
+      "meaning_en": "(humble) to receive / to eat / to drink"
+    },
+    {
+      "id": "jidoushi-tadoushi",
+      "pattern": "Transitive verb (他動詞) vs intransitive verb (自動詞) pairs",
+      "meaning_en": "verb pairs distinguishing 'X does Y' (transitive) from 'Y happens' (intransitive)"
+    },
+    {
+      "id": "kamoshirenai-might",
+      "pattern": "Plain form + かもしれない",
+      "meaning_en": "might / may / perhaps"
+    },
+    {
+      "id": "kata-way-of-doing",
+      "pattern": "Verb ます-stem + 方",
+      "meaning_en": "way of doing / how to do"
+    },
+    {
+      "id": "kedomo-formal-but",
+      "pattern": "けれども (mid-sentence or sentence-initial)",
+      "meaning_en": "but / however (formal-neutral)"
+    },
+    {
+      "id": "koto-ga-dekiru",
+      "pattern": "V plain non-past + ことができる",
+      "meaning_en": "can do / is able to do"
+    },
+    {
+      "id": "koto-ni-naru-be-decided",
+      "pattern": "V plain non-past / V ない + ことになる",
+      "meaning_en": "it is decided that / comes to be that"
+    },
+    {
+      "id": "koto-ni-suru-decide",
+      "pattern": "V plain non-past / V ない + ことにする",
+      "meaning_en": "decide to (active personal decision)"
+    },
+    {
+      "id": "kudasaru-honorific-verb",
+      "pattern": "くださる (honorific of くれる)",
+      "meaning_en": "(honorific) (someone superior) gives to me / us"
+    },
+    {
+      "id": "kureru-give-toward",
+      "pattern": "Giver が (Receiver に) Object を くれる",
+      "meaning_en": "to give (toward speaker / in-group)"
+    },
+    {
+      "id": "mae-ni-before-doing",
+      "pattern": "V plain non-past / noun + の + 前に",
+      "meaning_en": "before doing X / before X"
+    },
+    {
+      "id": "mairu-humble",
+      "pattern": "参る (humble of 行く / 来る)",
+      "meaning_en": "(humble) to go / to come"
+    },
+    {
+      "id": "morau-receive",
+      "pattern": "Receiver が Giver に / から Object を もらう",
+      "meaning_en": "to receive"
+    },
+    {
+      "id": "mousu-humble",
+      "pattern": "申す (humble of 言う)",
+      "meaning_en": "(humble) to say / to be called (a name)"
+    },
+    {
+      "id": "n-desu-explanation",
+      "pattern": "Plain form + んです / のです",
+      "meaning_en": "explains, gives reason, or softly asserts: 'it's that ___'"
+    },
+    {
+      "id": "nakereba-naranai",
+      "pattern": "Verb-ない stem + なければならない",
+      "meaning_en": "must / have to / need to"
+    },
+    {
+      "id": "nakute-mo-ii",
+      "pattern": "Verb-なく + てもいい",
+      "meaning_en": "don't have to / it's okay not to"
+    },
+    {
+      "id": "nara-conditional",
+      "pattern": "X + なら",
+      "meaning_en": "if (it is the case that) ___; as for ___"
+    },
+    {
+      "id": "nasai-command",
+      "pattern": "Verb ます-stem + なさい",
+      "meaning_en": "(do it) — gentle command"
+    },
+    {
+      "id": "nasaru-honorific",
+      "pattern": "なさる (honorific of する)",
+      "meaning_en": "(honorific) to do"
+    },
+    {
+      "id": "ni-naru-become",
+      "pattern": "X + になる",
+      "meaning_en": "become ___"
+    },
+    {
+      "id": "ni-suru-decide",
+      "pattern": "X + にする",
+      "meaning_en": "decide on / make it ___"
+    },
+    {
+      "id": "nikui-hard",
+      "pattern": "Verb stem + にくい",
+      "meaning_en": "hard to ___ / difficult to ___"
+    },
+    {
+      "id": "node-cause",
+      "pattern": "Plain form + ので",
+      "meaning_en": "because / since ___ (softer, more objective than から)"
+    },
+    {
+      "id": "noun-modifying-clause",
+      "pattern": "Plain-form clause + Noun",
+      "meaning_en": "noun-modifying (attributive) clauses: 'the ___ that ___'"
+    },
+    {
+      "id": "o-v-kudasai-polite-honor",
+      "pattern": "お + V ます-stem + ください (or ご + Sino-Japanese noun + ください)",
+      "meaning_en": "please do (very polite honorific request)"
+    },
+    {
+      "id": "ossharu-honorific",
+      "pattern": "おっしゃる (honorific of 言う)",
+      "meaning_en": "(honorific) to say"
+    },
+    {
+      "id": "owaru-finish",
+      "pattern": "Verb stem + 終わる",
+      "meaning_en": "finish ___ing"
+    },
+    {
+      "id": "passive-form",
+      "pattern": "Verb → passive form",
+      "meaning_en": "is done (passive); also expresses adversity / indirect affect"
+    },
+    {
+      "id": "potential-form",
+      "pattern": "Verb → potential form",
+      "meaning_en": "can do / is able to do"
+    },
+    {
+      "id": "shi-reason-listing",
+      "pattern": "Plain form + し (+ plain form + し + ...)",
+      "meaning_en": "and / besides (non-exhaustive listing of reasons or facts)"
+    },
+    {
+      "id": "shika-nai",
+      "pattern": "Noun (or V plain) + しか + negative predicate",
+      "meaning_en": "only / nothing but (negative-polarity 'only')"
+    },
+    {
+      "id": "shikashi-but",
+      "pattern": "しかし (sentence-initial)",
+      "meaning_en": "but / however (formal)"
+    },
+    {
+      "id": "sonkeigo-reru-rareru",
+      "pattern": "Verb → passive form (honorific usage)",
+      "meaning_en": "honorific use of passive form (polite way to describe superior's actions)"
+    },
+    {
+      "id": "sorede-and-then",
+      "pattern": "それで (sentence-initial)",
+      "meaning_en": "and then / so / as a result"
+    },
+    {
+      "id": "soredemo-even-so",
+      "pattern": "それでも (sentence-initial)",
+      "meaning_en": "even so / nonetheless / still"
+    },
+    {
+      "id": "sorekara-after",
+      "pattern": "それから (sentence-initial)",
+      "meaning_en": "and then / after that / in addition"
+    },
+    {
+      "id": "sou-da-appearance",
+      "pattern": "Verb-stem / い-adj stem / な-adj root + そう(だ/です)",
+      "meaning_en": "looks like / seems (appearance-based judgment)"
+    },
+    {
+      "id": "sou-da-hearsay",
+      "pattern": "Plain form + そう(だ/です)",
+      "meaning_en": "I heard that / apparently (reported speech)"
+    },
+    {
+      "id": "sou-iu-kou-iu",
+      "pattern": "こういう / そういう / ああいう / どういう + noun",
+      "meaning_en": "this kind of / that kind of / that kind of (over there) / what kind of"
+    },
+    {
+      "id": "sugiru-too-much",
+      "pattern": "Verb stem / adj stem + すぎる",
+      "meaning_en": "too much / overly ___"
+    },
+    {
+      "id": "ta-koto-ga-aru",
+      "pattern": "Verb-た + ことがある",
+      "meaning_en": "have done ___ (experience)"
+    },
+    {
+      "id": "tai-to-omou-want-to-think",
+      "pattern": "Verb stem + たいと思う",
+      "meaning_en": "I (think I) want to do"
+    },
+    {
+      "id": "tara-conditional",
+      "pattern": "Verb-た + ら",
+      "meaning_en": "if / when ___ (general conditional)"
+    },
+    {
+      "id": "tari-tari-suru",
+      "pattern": "Verb-た + り + Verb-た + り + する",
+      "meaning_en": "do things like X and Y (non-exhaustive list of actions)"
+    },
+    {
+      "id": "te-ageru-favor-given",
+      "pattern": "V-て form + あげる",
+      "meaning_en": "I do a favor for (someone outside my in-group)"
+    },
+    {
+      "id": "te-hoshii-want-someone",
+      "pattern": "V-て form + ほしい",
+      "meaning_en": "want someone (else) to do X"
+    },
+    {
+      "id": "te-itadaku-polite-favor-received",
+      "pattern": "V-て form + いただく",
+      "meaning_en": "I humbly receive the favor of X doing Y (humble)"
+    },
+    {
+      "id": "te-kara-after-doing",
+      "pattern": "Verb-て form + から",
+      "meaning_en": "after doing X (then Y)"
+    },
+    {
+      "id": "te-kureru-favor-received",
+      "pattern": "V-て form + くれる",
+      "meaning_en": "(someone) does a favor for me / us"
+    },
+    {
+      "id": "te-mo-ii-permission",
+      "pattern": "Verb-て + もいい / もいいです",
+      "meaning_en": "may / it's okay to ___ (permission)"
+    },
+    {
+      "id": "te-morau-request-favor",
+      "pattern": "V-て form + もらう",
+      "meaning_en": "I receive the favor of X doing Y / I have X do Y"
+    },
+    {
+      "id": "te-wa-ikenai-prohibition",
+      "pattern": "Verb-て + はいけない / はいけません",
+      "meaning_en": "must not ___ (prohibition)"
+    },
+    {
+      "id": "to-conditional",
+      "pattern": "Verb (dictionary form) + と",
+      "meaning_en": "whenever / when (natural consequence)"
+    },
+    {
+      "id": "to-iu",
+      "pattern": "Quoted phrase + と言う",
+      "meaning_en": "say that ___; be called ___"
+    },
+    {
+      "id": "to-omou",
+      "pattern": "Plain form + と思う",
+      "meaning_en": "I think (that) ___"
+    },
+    {
+      "id": "toka-listing",
+      "pattern": "X とか Y (とか)",
+      "meaning_en": "like X and Y / things like (non-exhaustive casual listing)"
+    },
+    {
+      "id": "tsumori-datta-had-intended",
+      "pattern": "V plain non-past + つもりだった",
+      "meaning_en": "had intended to / was going to"
+    },
+    {
+      "id": "tsumori-intention",
+      "pattern": "Verb (dictionary form) + つもり",
+      "meaning_en": "intend to / plan to ___"
+    },
+    {
+      "id": "tte-quotation",
+      "pattern": "Plain form / phrase + って",
+      "meaning_en": "(casual) that... / they said... / the thing called..."
+    },
+    {
+      "id": "v-temo-even-if",
+      "pattern": "V-て form + も",
+      "meaning_en": "even if / even though (hypothetical or counterfactual contrast)"
+    },
+    {
+      "id": "volitional-form",
+      "pattern": "Verb → volitional form",
+      "meaning_en": "let's ___; I shall ___ (plain volitional)"
+    },
+    {
+      "id": "yaru-casual-giving",
+      "pattern": "Giver が Receiver に Object を やる",
+      "meaning_en": "to give (casual / to inferiors, pets, plants)"
+    },
+    {
+      "id": "yasui-easy",
+      "pattern": "Verb stem + やすい",
+      "meaning_en": "easy to ___"
+    },
+    {
+      "id": "you-ka-to-omou",
+      "pattern": "Verb volitional + かと思う",
+      "meaning_en": "thinking of doing / half-considering"
+    },
+    {
+      "id": "you-ni-suru",
+      "pattern": "Verb plain non-past + ようにする / ようにしている",
+      "meaning_en": "make it so that / try to do (habitually)"
+    },
+    {
+      "id": "you-to-omou-volitional-intent",
+      "pattern": "Verb volitional form + と思う",
+      "meaning_en": "I think I will / intend to do"
+    },
+    {
+      "id": "zutsu-each-per",
+      "pattern": "Number + counter + ずつ",
+      "meaning_en": "each / per / at a rate of"
+    }
+  ],
+  "N3": [
+    {
+      "id": "aida-ni",
+      "pattern": "V 〜ている / noun-の / adj + 間 or 間に",
+      "meaning_en": "during / while (a period within which something happens)"
+    },
+    {
+      "id": "au-together",
+      "pattern": "Verb ます-stem + 合う",
+      "meaning_en": "do X mutually / reciprocally"
+    },
+    {
+      "id": "ba-hodo",
+      "pattern": "Verb-ば form + Verb dictionary form + ほど",
+      "meaning_en": "the more X, the more Y"
+    },
+    {
+      "id": "ba-yokatta",
+      "pattern": "Verb-ば form + よかった",
+      "meaning_en": "should have / would have been better if"
+    },
+    {
+      "id": "bakari-de-naku",
+      "pattern": "Plain form + ばかりでなく",
+      "meaning_en": "not only X but also Y (formal)"
+    },
+    {
+      "id": "bakari-ka-not-only",
+      "pattern": "Plain form + ばかりか",
+      "meaning_en": "not only X but also Y"
+    },
+    {
+      "id": "bakari-ni-merely",
+      "pattern": "Plain form + ばかりに",
+      "meaning_en": "merely because / just because (often with negative outcome)"
+    },
+    {
+      "id": "bakari-only",
+      "pattern": "Noun / verb (〜て form / plain) + ばかり",
+      "meaning_en": "only / nothing but / just (emphatic)"
+    },
+    {
+      "id": "beki-da",
+      "pattern": "Verb (dictionary form) + べきだ",
+      "meaning_en": "should / ought to (moral or social obligation)"
+    },
+    {
+      "id": "buri-ni-first-time",
+      "pattern": "Time period + ぶり(に)",
+      "meaning_en": "for the first time in / after X"
+    },
+    {
+      "id": "causative-passive",
+      "pattern": "Verb → causative-passive form",
+      "meaning_en": "be made to do / be forced to do"
+    },
+    {
+      "id": "chuu-during",
+      "pattern": "Noun + 中 (ちゅう / じゅう)",
+      "meaning_en": "during / in the middle of / throughout"
+    },
+    {
+      "id": "dake-atte-as-expected",
+      "pattern": "Plain form + だけあって",
+      "meaning_en": "as one would expect from / fittingly"
+    },
+    {
+      "id": "dake-de-naku",
+      "pattern": "Plain form + だけでなく",
+      "meaning_en": "not only X but also Y (neutral)"
+    },
+    {
+      "id": "dake-ni-precisely",
+      "pattern": "Plain form + だけに",
+      "meaning_en": "precisely because / being X, all the more"
+    },
+    {
+      "id": "darake-full-of",
+      "pattern": "Noun + だらけ",
+      "meaning_en": "full of / covered with (usually negative)"
+    },
+    {
+      "id": "dashi-suddenly-start",
+      "pattern": "Verb ます-stem + 出す",
+      "meaning_en": "suddenly start (doing X) / begin abruptly"
+    },
+    {
+      "id": "dokoro-dewa-nai-no-time",
+      "pattern": "Noun / V plain + どころではない",
+      "meaning_en": "no time for / can't afford to / out of the question"
+    },
+    {
+      "id": "dokoro-ka-far-from",
+      "pattern": "Plain form + どころか",
+      "meaning_en": "far from / let alone / on the contrary"
+    },
+    {
+      "id": "furi-wo-suru-pretend",
+      "pattern": "Plain form + ふりをする",
+      "meaning_en": "to pretend to / act as if"
+    },
+    {
+      "id": "ge-looking",
+      "pattern": "i-adj / na-adj / V stem + げ",
+      "meaning_en": "looking / appearing (-like)"
+    },
+    {
+      "id": "gimi-tendency",
+      "pattern": "Noun / V ます-stem + 気味",
+      "meaning_en": "appearing / tending to / looking slightly"
+    },
+    {
+      "id": "gotoni-each",
+      "pattern": "Noun / V plain non-past + ごとに",
+      "meaning_en": "every / each / every time"
+    },
+    {
+      "id": "hodo-extent",
+      "pattern": "Noun / verb plain + ほど; also A は B ほど [adj]-ない",
+      "meaning_en": "to the extent of / not as ___ as"
+    },
+    {
+      "id": "hoka-nai-no-choice",
+      "pattern": "Verb plain non-past + (より)ほか(は)ない",
+      "meaning_en": "have no choice but to / there's no option except"
+    },
+    {
+      "id": "igai-other-than",
+      "pattern": "Noun + 以外(に / には / は)",
+      "meaning_en": "other than / besides / except for"
+    },
+    {
+      "id": "ippou-da-keeps",
+      "pattern": "Verb plain non-past + 一方だ",
+      "meaning_en": "keeps X-ing / continues to increase (one direction)"
+    },
+    {
+      "id": "ippou-de-one-hand",
+      "pattern": "Plain form + 一方で",
+      "meaning_en": "on the other hand / while at the same time"
+    },
+    {
+      "id": "irai-since",
+      "pattern": "V-て form / noun + 以来",
+      "meaning_en": "ever since / since (a specific past event)"
+    },
+    {
+      "id": "ka-dou-ka",
+      "pattern": "Plain form (or noun / na-adj root) + かどうか",
+      "meaning_en": "whether or not"
+    },
+    {
+      "id": "kagiri-as-long-as",
+      "pattern": "V plain / i-adj / noun + である + 限り",
+      "meaning_en": "as long as / to the extent that / as far as"
+    },
+    {
+      "id": "kakeru-halfway",
+      "pattern": "Verb ます-stem + かける",
+      "meaning_en": "half-done / in the middle of / about to (interrupted action)"
+    },
+    {
+      "id": "kawari-ni-instead",
+      "pattern": "V plain / noun + の + 代わりに",
+      "meaning_en": "instead of / in exchange for"
+    },
+    {
+      "id": "ki-ga-suru-feel-like",
+      "pattern": "Plain form + 気がする",
+      "meaning_en": "feel like / have a feeling that"
+    },
+    {
+      "id": "kiri-only",
+      "pattern": "Noun / number + 切り / きり",
+      "meaning_en": "only / exclusively / just"
+    },
+    {
+      "id": "kke-casual-wondering",
+      "pattern": "Plain form + っけ",
+      "meaning_en": "was it the case that / I can't quite remember (casual)"
+    },
+    {
+      "id": "kko-nai",
+      "pattern": "Verb ます-stem + っこない",
+      "meaning_en": "absolutely not / no way / there's no chance"
+    },
+    {
+      "id": "komi-into",
+      "pattern": "Verb ます-stem + 込む",
+      "meaning_en": "do X thoroughly / into (a space or state)"
+    },
+    {
+      "id": "koso-precisely",
+      "pattern": "Noun + こそ",
+      "meaning_en": "precisely / the very / it is exactly"
+    },
+    {
+      "id": "koto-da-emphatic",
+      "pattern": "Verb plain non-past + ことだ",
+      "meaning_en": "should do / it's advisable / the important thing is to"
+    },
+    {
+      "id": "koto-ni-surprise",
+      "pattern": "i-adj / na-adj (+ な) / V-た + ことに(は)",
+      "meaning_en": "to X's surprise / delight / disappointment"
+    },
+    {
+      "id": "koto-nominalizer",
+      "pattern": "Verb plain form / na-adj + な + こと",
+      "meaning_en": "nominalizer: 'the act / fact of doing'"
+    },
+    {
+      "id": "kurai-extent",
+      "pattern": "Noun / verb plain + くらい / ぐらい",
+      "meaning_en": "about / approximately / to the extent that"
+    },
+    {
+      "id": "kurai-nara-rather",
+      "pattern": "V plain non-past + くらいなら",
+      "meaning_en": "rather than / if it comes to X, I'd rather Y"
+    },
+    {
+      "id": "kuse-ni-despite",
+      "pattern": "Plain form + くせに",
+      "meaning_en": "despite / although (critical / reproachful contrast)"
+    },
+    {
+      "id": "mama",
+      "pattern": "Verb-た / noun-の / i-adj / demonstrative + まま",
+      "meaning_en": "without changing / as is / the way it was"
+    },
+    {
+      "id": "mitai-looks-like",
+      "pattern": "Plain form / noun + みたい(だ/です)",
+      "meaning_en": "looks like / seems / is like (casual)"
+    },
+    {
+      "id": "mon-casual-because",
+      "pattern": "Plain form + んだもん",
+      "meaning_en": "(it's) because / that's why (casual whining)"
+    },
+    {
+      "id": "mono-da-general",
+      "pattern": "Plain form + ものだ",
+      "meaning_en": "it's natural / should be / generally (general truth or tendency)"
+    },
+    {
+      "id": "mono-reason-assertion",
+      "pattern": "Plain form + もの / もん",
+      "meaning_en": "because / since (emotional or justifying)"
+    },
+    {
+      "id": "muke-targeted-for",
+      "pattern": "Noun + 向け(に / の)",
+      "meaning_en": "targeted at / for (a specific audience)"
+    },
+    {
+      "id": "muki-suitable-for",
+      "pattern": "Noun + 向き(の / に)",
+      "meaning_en": "suitable for / naturally fitting"
+    },
+    {
+      "id": "n-da-kara-emphatic",
+      "pattern": "Plain form + んだから",
+      "meaning_en": "since / because (emphatic)"
+    },
+    {
+      "id": "nagara",
+      "pattern": "Verb ます-stem + ながら",
+      "meaning_en": "while doing (two simultaneous actions, same subject)"
+    },
+    {
+      "id": "nai-de-without-doing",
+      "pattern": "Verb ない-form + で",
+      "meaning_en": "without doing / instead of doing"
+    },
+    {
+      "id": "nai-koto-wa-nai",
+      "pattern": "V ない / i-adj くない + ことはない",
+      "meaning_en": "it's not that one doesn't / it's not impossible to"
+    },
+    {
+      "id": "nai-wake-ni-ikanai",
+      "pattern": "V ない-form + わけにはいかない",
+      "meaning_en": "can't not do / have to (social or moral obligation)"
+    },
+    {
+      "id": "nakucha-nakya",
+      "pattern": "Verb-ない stem + なくちゃ / なきゃ (+ いけない / ならない)",
+      "meaning_en": "must / have to (casual contractions)"
+    },
+    {
+      "id": "nan-ka-dismissive",
+      "pattern": "Noun + なんか",
+      "meaning_en": "things like / (dismissive) such as"
+    },
+    {
+      "id": "nan-te-how",
+      "pattern": "Phrase + なんて",
+      "meaning_en": "how / such (a thing) as (often surprise, disdain, or dismissal)"
+    },
+    {
+      "id": "naoshi-redo",
+      "pattern": "Verb ます-stem + 直す",
+      "meaning_en": "redo / do (X) over again"
+    },
+    {
+      "id": "ni-ataru-correspond",
+      "pattern": "Noun + に当たる",
+      "meaning_en": "correspond to / be equivalent to / fall on (a day)"
+    },
+    {
+      "id": "ni-chigainai-must",
+      "pattern": "Plain form + にちがいない",
+      "meaning_en": "must be / certainly / no doubt"
+    },
+    {
+      "id": "ni-kakete-through",
+      "pattern": "Noun + から + Noun + にかけて",
+      "meaning_en": "from X through Y / over the span of"
+    },
+    {
+      "id": "ni-kanshite-regarding",
+      "pattern": "Noun + に関して / に関する",
+      "meaning_en": "regarding / concerning (formal)"
+    },
+    {
+      "id": "ni-kawatte-instead",
+      "pattern": "Noun + にかわって / にかわり",
+      "meaning_en": "instead of / on behalf of / in place of"
+    },
+    {
+      "id": "ni-kimatte-iru",
+      "pattern": "Plain form + に決まっている",
+      "meaning_en": "it's definitely / of course / for sure"
+    },
+    {
+      "id": "ni-kurabete-compared",
+      "pattern": "Noun + に比べて / に比べ",
+      "meaning_en": "compared to / in comparison with"
+    },
+    {
+      "id": "ni-oite-in-at",
+      "pattern": "Noun + において / における",
+      "meaning_en": "in / at / regarding (formal)"
+    },
+    {
+      "id": "ni-shitemo-even",
+      "pattern": "Plain form + にしても",
+      "meaning_en": "even if / even assuming / even for"
+    },
+    {
+      "id": "ni-taishite-toward",
+      "pattern": "Noun + に対して",
+      "meaning_en": "toward / against / in contrast to"
+    },
+    {
+      "id": "ni-totte",
+      "pattern": "Noun + にとって",
+      "meaning_en": "for / to / from the perspective of"
+    },
+    {
+      "id": "ni-tsuite",
+      "pattern": "Noun + について",
+      "meaning_en": "about / regarding"
+    },
+    {
+      "id": "ni-tsurete-as",
+      "pattern": "V plain non-past / noun + につれて",
+      "meaning_en": "as (X progresses/increases), correspondingly"
+    },
+    {
+      "id": "ni-yotte",
+      "pattern": "Noun + によって",
+      "meaning_en": "by means of / depending on / by (passive agent)"
+    },
+    {
+      "id": "no-nominalizer",
+      "pattern": "Verb plain form / na-adj + な + の",
+      "meaning_en": "nominalizer: 'the act / fact of doing' (perceptual/concrete)"
+    },
+    {
+      "id": "noni-although",
+      "pattern": "Plain form + のに",
+      "meaning_en": "although / even though (contrary to expectation)"
+    },
+    {
+      "id": "okage-sei-de",
+      "pattern": "V plain / noun-の + おかげで (positive) or せいで (negative)",
+      "meaning_en": "thanks to / because of (with explicit positive or negative attribution)"
+    },
+    {
+      "id": "okini-intervals",
+      "pattern": "Number + counter + おきに",
+      "meaning_en": "at intervals of / every other"
+    },
+    {
+      "id": "ppoi-seems",
+      "pattern": "Noun / i-adj stem / V stem + っぽい",
+      "meaning_en": "seems / looks / -ish / tends to"
+    },
+    {
+      "id": "pponashi-left",
+      "pattern": "Verb ます-stem + っぱなし",
+      "meaning_en": "leave X in a state / continuously / without stopping"
+    },
+    {
+      "id": "rashii-seems",
+      "pattern": "Plain form / noun + らしい",
+      "meaning_en": "seems / apparently / typical of"
+    },
+    {
+      "id": "sae-even",
+      "pattern": "Noun + さえ (+ negative or extreme statement)",
+      "meaning_en": "even (emphatic, minimal case)"
+    },
+    {
+      "id": "saichu-in-the-middle",
+      "pattern": "Noun / V 〜ている + 最中",
+      "meaning_en": "in the middle of / right in the midst of"
+    },
+    {
+      "id": "shidai-depending",
+      "pattern": "Noun + 次第 / V ます-stem + 次第",
+      "meaning_en": "depending on / as soon as (formal)"
+    },
+    {
+      "id": "shou-ga-nai",
+      "pattern": "しょうがない / しようがない (standalone)",
+      "meaning_en": "it can't be helped / nothing to do about it"
+    },
+    {
+      "id": "ta-bakari",
+      "pattern": "Verb-た form + ばかり",
+      "meaning_en": "just (recently) did"
+    },
+    {
+      "id": "ta-hou-ga-ii",
+      "pattern": "Verb-た form + ほうがいい",
+      "meaning_en": "had better / it's better to"
+    },
+    {
+      "id": "ta-kiri-since-last",
+      "pattern": "Verb-た form + きり + (negative continuation)",
+      "meaning_en": "since last doing X, (haven't done Y) / only doing X and no more"
+    },
+    {
+      "id": "ta-tokoro",
+      "pattern": "Verb form + ところ",
+      "meaning_en": "just (now) did / just about to do / in the middle of doing"
+    },
+    {
+      "id": "tabi-ni-every-time",
+      "pattern": "V plain non-past / noun-の + たびに",
+      "meaning_en": "every time / whenever"
+    },
+    {
+      "id": "tagaru-third-person-desire",
+      "pattern": "Verb stem + たがる / たがっている",
+      "meaning_en": "(third person) wants to / shows signs of wanting"
+    },
+    {
+      "id": "tame-ni",
+      "pattern": "V plain / noun + の + ために",
+      "meaning_en": "for the purpose of / for the sake of / because of"
+    },
+    {
+      "id": "tatoe-temo",
+      "pattern": "たとえ + V-て form + も",
+      "meaning_en": "even if (hypothetical emphatic)"
+    },
+    {
+      "id": "te-aru",
+      "pattern": "Transitive verb-て form + ある",
+      "meaning_en": "has been done (state from intentional action)"
+    },
+    {
+      "id": "te-goran-try-casual",
+      "pattern": "V-て form + ごらん(なさい)",
+      "meaning_en": "try doing (warm / parental suggestion)"
+    },
+    {
+      "id": "te-hajimete-only-after",
+      "pattern": "V-て form + 初めて",
+      "meaning_en": "only after / not until"
+    },
+    {
+      "id": "te-iku",
+      "pattern": "Verb-て form + いく",
+      "meaning_en": "going on / away from reference point (spatially or temporally)"
+    },
+    {
+      "id": "te-koso-only-by",
+      "pattern": "V-て form + こそ",
+      "meaning_en": "only by / it is precisely by doing"
+    },
+    {
+      "id": "te-kuru",
+      "pattern": "Verb-て form + くる",
+      "meaning_en": "coming to / becoming (toward reference point)"
+    },
+    {
+      "id": "te-miru",
+      "pattern": "Verb-て form + みる",
+      "meaning_en": "try doing (to see what happens)"
+    },
+    {
+      "id": "te-naranai-cant-help",
+      "pattern": "V-て form / i-adj 〜くて / na-adj で + ならない",
+      "meaning_en": "can't help feeling / uncontrollably"
+    },
+    {
+      "id": "te-oku",
+      "pattern": "Verb-て form + おく",
+      "meaning_en": "do in advance / leave in a state"
+    },
+    {
+      "id": "te-shikata-ga-nai",
+      "pattern": "V-て / i-adj 〜くて / na-adj で + しかたがない",
+      "meaning_en": "can't help feeling / unbearably (more formal)"
+    },
+    {
+      "id": "te-shimau",
+      "pattern": "Verb-て form + しまう",
+      "meaning_en": "completion / regret (finish doing / end up doing)"
+    },
+    {
+      "id": "te-shou-ga-nai",
+      "pattern": "V-て / i-adj 〜くて / na-adj で + しょうがない",
+      "meaning_en": "can't help feeling / unbearably"
+    },
+    {
+      "id": "te-tamaranai-unbearably",
+      "pattern": "V-て form / i-adj 〜くて / na-adj で + たまらない",
+      "meaning_en": "unbearably / can't stand how"
+    },
+    {
+      "id": "to-ieba-speaking-of",
+      "pattern": "Noun / plain form + と言えば",
+      "meaning_en": "speaking of / when it comes to"
+    },
+    {
+      "id": "to-itta-such-as",
+      "pattern": "Noun + といった + noun",
+      "meaning_en": "such as / things like"
+    },
+    {
+      "id": "to-itte-mo-although",
+      "pattern": "Plain form + と言っても",
+      "meaning_en": "although I say / although we call it"
+    },
+    {
+      "id": "to-iu-yori-rather",
+      "pattern": "Plain form + というより",
+      "meaning_en": "rather than / more than saying X"
+    },
+    {
+      "id": "to-tan-moment",
+      "pattern": "Verb-た form + とたん(に)",
+      "meaning_en": "the moment that / as soon as"
+    },
+    {
+      "id": "to-tomoni-together",
+      "pattern": "Noun / V plain + とともに",
+      "meaning_en": "together with / as X happens"
+    },
+    {
+      "id": "to-wa-kagiranai",
+      "pattern": "Plain form + とは限らない",
+      "meaning_en": "not necessarily / not always"
+    },
+    {
+      "id": "toshite-as",
+      "pattern": "Noun + として",
+      "meaning_en": "as / in the role of / in the capacity of"
+    },
+    {
+      "id": "tsuide-ni",
+      "pattern": "V plain / noun + の + ついでに",
+      "meaning_en": "while I'm at it / on the way / taking the opportunity"
+    },
+    {
+      "id": "tsuzukeru-continue",
+      "pattern": "Verb ます-stem + 続ける",
+      "meaning_en": "continue doing / keep doing"
+    },
+    {
+      "id": "uchi-ni",
+      "pattern": "V plain non-past / V ない-form / い-adj / noun-の / な-adj + な + うちに",
+      "meaning_en": "while (the state holds) / before (it changes)"
+    },
+    {
+      "id": "ue-de-upon",
+      "pattern": "V-た form / noun + の + 上で",
+      "meaning_en": "upon doing / after careful X (as a prerequisite)"
+    },
+    {
+      "id": "wake-da-meaning",
+      "pattern": "Plain form + わけだ",
+      "meaning_en": "it means that / no wonder / that's why"
+    },
+    {
+      "id": "wake-dewa-nai",
+      "pattern": "Plain form + わけではない",
+      "meaning_en": "it's not (necessarily) that / it doesn't mean that"
+    },
+    {
+      "id": "wake-ga-nai",
+      "pattern": "Plain form + わけがない",
+      "meaning_en": "there's no way / it's impossible that"
+    },
+    {
+      "id": "wake-ni-wa-ikanai",
+      "pattern": "V plain non-past + わけにはいかない",
+      "meaning_en": "can't afford to / can't simply do (due to circumstances)"
+    },
+    {
+      "id": "warini-considering",
+      "pattern": "Plain form + わりに(は)",
+      "meaning_en": "considering / for (an X), (relatively) Y"
+    },
+    {
+      "id": "wo-hajime-including",
+      "pattern": "Noun + をはじめ(として / とする)",
+      "meaning_en": "starting with / including / such as (representative example)"
+    },
+    {
+      "id": "you-da-appearance",
+      "pattern": "Plain form + ようだ",
+      "meaning_en": "appears / seems (evidence-based, formal)"
+    },
+    {
+      "id": "you-ga-nai-no-way",
+      "pattern": "Verb ます-stem + ようがない / ようもない",
+      "meaning_en": "there's no way to / can't possibly"
+    },
+    {
+      "id": "you-ni-purpose",
+      "pattern": "V plain non-past (potential / intransitive / ない-form) + ように",
+      "meaning_en": "so that / in order to (non-volitional goal)"
+    },
+    {
+      "id": "zu-ni",
+      "pattern": "Verb negative stem + ずに",
+      "meaning_en": "without doing"
+    },
+    {
+      "id": "zuni-sumu",
+      "pattern": "V negative stem + ずに済む",
+      "meaning_en": "get by without / manage without having to"
+    }
+  ],
+  "N2": [
+    {
+      "id": "ageku-ni-end-up",
+      "pattern": "V-た form / noun + の + あげく(に)",
+      "meaning_en": "in the end / after all / finally (negative result)"
+    },
+    {
+      "id": "amari-too-much",
+      "pattern": "V plain / i-adj / na-adj な / noun の + あまり",
+      "meaning_en": "out of excess / from too much"
+    },
+    {
+      "id": "ato-wa-rest",
+      "pattern": "Noun / plain form + あとは",
+      "meaning_en": "the rest is / all that's left is"
+    },
+    {
+      "id": "atte-no-thanks-to",
+      "pattern": "Noun + あっての + noun",
+      "meaning_en": "only possible thanks to / made possible by"
+    },
+    {
+      "id": "ba-koso-precisely-because",
+      "pattern": "V ば-form + こそ",
+      "meaning_en": "precisely because / it is only because"
+    },
+    {
+      "id": "bakari-no",
+      "pattern": "Verb ます-stem / plain form + ばかりの / ばかりだ",
+      "meaning_en": "nothing but / only one way (to decline / increase)"
+    },
+    {
+      "id": "beku-in-order-to",
+      "pattern": "Verb dict-form + べく",
+      "meaning_en": "in order to / for the purpose of (literary)"
+    },
+    {
+      "id": "buru-pretend",
+      "pattern": "Noun / i-adj stem / na-adj root + ぶる",
+      "meaning_en": "pretend to be / put on airs of"
+    },
+    {
+      "id": "dake-mashi-da",
+      "pattern": "Plain form + だけましだ",
+      "meaning_en": "at least X (is better than nothing) / could be worse"
+    },
+    {
+      "id": "dake-nara",
+      "pattern": "Noun / V plain + だけなら",
+      "meaning_en": "if only / if it's just X"
+    },
+    {
+      "id": "dake-no-koto-wa-aru",
+      "pattern": "Plain form + だけのことはある",
+      "meaning_en": "(it's) as expected from / lives up to"
+    },
+    {
+      "id": "dano-dano",
+      "pattern": "X だの Y だの",
+      "meaning_en": "things like X and Y (complaining / disparaging listing)"
+    },
+    {
+      "id": "datte-casual-because",
+      "pattern": "だって (sentence-initial, casual)",
+      "meaning_en": "because / but / however (casual defensive)"
+    },
+    {
+      "id": "doori-just-as",
+      "pattern": "Noun + 通り / どおり",
+      "meaning_en": "just as / according to / exactly like"
+    },
+    {
+      "id": "dzurai-hard-emotional",
+      "pattern": "Verb ます-stem + づらい",
+      "meaning_en": "hard to do (emotionally / uncomfortably)"
+    },
+    {
+      "id": "gatai-difficult",
+      "pattern": "Verb ます-stem + がたい",
+      "meaning_en": "hard / difficult to (formal)"
+    },
+    {
+      "id": "hanmen-on-other-hand",
+      "pattern": "Plain form + 反面",
+      "meaning_en": "on the other hand / while (one side)"
+    },
+    {
+      "id": "hate-ni-after",
+      "pattern": "V-た form / noun + の + 果てに",
+      "meaning_en": "at the very end of / after (extensive process)"
+    },
+    {
+      "id": "hodo-dewa-nai",
+      "pattern": "Plain form + ほどではない",
+      "meaning_en": "not to the extent of / not as much as"
+    },
+    {
+      "id": "hodo-no-mono-dewa-nai",
+      "pattern": "Plain form + ほどのことではない / ほどのものではない",
+      "meaning_en": "not worth that much / not such a big deal"
+    },
+    {
+      "id": "ijou-since",
+      "pattern": "Plain form + 以上(は)",
+      "meaning_en": "since / now that / as long as"
+    },
+    {
+      "id": "ikan-depending",
+      "pattern": "Noun + いかん / いかんで / いかんによって",
+      "meaning_en": "depending on / according to (formal)"
+    },
+    {
+      "id": "ja-arumai-shi",
+      "pattern": "Noun / plain form + じゃあるまいし",
+      "meaning_en": "it's not as if / since it's not like"
+    },
+    {
+      "id": "ka-nai-ka-no-uchi-ni",
+      "pattern": "V dict + か + V ない + かのうちに",
+      "meaning_en": "no sooner (had X) than Y / barely had one Xed when Y"
+    },
+    {
+      "id": "ka-no-you-ni",
+      "pattern": "Plain form + かのように",
+      "meaning_en": "as if / as though"
+    },
+    {
+      "id": "ka-to-iu-to",
+      "pattern": "Plain form + かというと / かといえば",
+      "meaning_en": "as for whether / if you ask whether"
+    },
+    {
+      "id": "ka-to-omou-to",
+      "pattern": "V-た form + かと思うと / かと思ったら",
+      "meaning_en": "no sooner had / just when (unexpected change)"
+    },
+    {
+      "id": "kagiri-da-emotional",
+      "pattern": "i-adj / na-adj + 限りだ",
+      "meaning_en": "feel extremely / the limit of (an emotion)"
+    },
+    {
+      "id": "kane-nai-might",
+      "pattern": "Verb ます-stem + かねない",
+      "meaning_en": "might / could (something bad)"
+    },
+    {
+      "id": "kane-ru-hard-to",
+      "pattern": "Verb ます-stem + かねる",
+      "meaning_en": "cannot (quite) / hard to / difficult to"
+    },
+    {
+      "id": "kara-iu-to",
+      "pattern": "Noun + からいうと / からいえば / からいって",
+      "meaning_en": "from X's viewpoint / speaking from X"
+    },
+    {
+      "id": "kara-koso-precisely-because",
+      "pattern": "Plain form + からこそ",
+      "meaning_en": "precisely because / it is exactly because"
+    },
+    {
+      "id": "kara-miru-to",
+      "pattern": "Noun + から見ると / から見れば / から見て",
+      "meaning_en": "from the viewpoint of / from X's perspective"
+    },
+    {
+      "id": "kara-ni-wa",
+      "pattern": "Plain form + からには",
+      "meaning_en": "now that / since (with strong obligation)"
+    },
+    {
+      "id": "kara-shite",
+      "pattern": "Noun + からして",
+      "meaning_en": "judging from / starting with (as a representative example)"
+    },
+    {
+      "id": "kara-suru-to",
+      "pattern": "Noun + からすると / からすれば",
+      "meaning_en": "from X's standpoint / judging from"
+    },
+    {
+      "id": "kara-to-itte",
+      "pattern": "Plain form + からといって",
+      "meaning_en": "just because / even though (one says)"
+    },
+    {
+      "id": "kekka-result",
+      "pattern": "V-た form / noun + の + 結果",
+      "meaning_en": "as a result of / after"
+    },
+    {
+      "id": "kiwamari-nai",
+      "pattern": "na-adj root + 極まりない / 極まる",
+      "meaning_en": "extremely / in the extreme"
+    },
+    {
+      "id": "koto-dakara",
+      "pattern": "Noun + の + ことだから",
+      "meaning_en": "knowing X / given that it's X"
+    },
+    {
+      "id": "koto-kara-from-fact",
+      "pattern": "Plain form + ことから",
+      "meaning_en": "from the fact that / based on the fact"
+    },
+    {
+      "id": "koto-tote",
+      "pattern": "Plain form / noun + の + こととて",
+      "meaning_en": "since / because (formal, explanatory)"
+    },
+    {
+      "id": "made-mo-nai",
+      "pattern": "Verb dict-form + までもない",
+      "meaning_en": "no need to even / not worth (doing)"
+    },
+    {
+      "id": "mai-not-likely",
+      "pattern": "Verb dict / ます-stem + まい",
+      "meaning_en": "will not / probably not / intention not to"
+    },
+    {
+      "id": "makuru-extensively",
+      "pattern": "Verb ます-stem + まくる",
+      "meaning_en": "do X a lot / do X extensively / keep doing"
+    },
+    {
+      "id": "mamire-smeared",
+      "pattern": "Noun + まみれ",
+      "meaning_en": "smeared / covered with (often messy or unpleasant)"
+    },
+    {
+      "id": "meku-have-look",
+      "pattern": "Noun + めく",
+      "meaning_en": "have a look / hint / feel of"
+    },
+    {
+      "id": "mono-dakara",
+      "pattern": "Plain form + ものだから / もので",
+      "meaning_en": "because / it's because (excusing / justifying)"
+    },
+    {
+      "id": "mono-ga-aru",
+      "pattern": "Plain form + ものがある",
+      "meaning_en": "there is something (about it) / is impressively"
+    },
+    {
+      "id": "mono-nara-if-possible",
+      "pattern": "V potential form + ものなら",
+      "meaning_en": "if (it were) possible / if I could"
+    },
+    {
+      "id": "mono-no-although",
+      "pattern": "Plain form + ものの",
+      "meaning_en": "although / even though (formal)"
+    },
+    {
+      "id": "mono-to-shite",
+      "pattern": "Noun + ものとして",
+      "meaning_en": "as / regarded as / assuming that"
+    },
+    {
+      "id": "nai-dewa-irarenai",
+      "pattern": "V ない-form + ではいられない",
+      "meaning_en": "can't help doing / can't stop oneself from (casual variant)"
+    },
+    {
+      "id": "nai-koto-niwa",
+      "pattern": "V ない-form + ことには",
+      "meaning_en": "unless / without doing (X, can't do Y)"
+    },
+    {
+      "id": "nai-made-mo",
+      "pattern": "V ない-form + までも",
+      "meaning_en": "even if not quite X / not necessarily X, but at least"
+    },
+    {
+      "id": "nai-nomi-narazu",
+      "pattern": "V ない + のみならず",
+      "meaning_en": "not only does not / not just failing to"
+    },
+    {
+      "id": "naku-mo-nai",
+      "pattern": "V ない-form + くもない / もない",
+      "meaning_en": "not that I don't / it's not that X isn't"
+    },
+    {
+      "id": "nani-se",
+      "pattern": "なにせ (sentence-initial)",
+      "meaning_en": "after all / the thing is"
+    },
+    {
+      "id": "nani-shiro",
+      "pattern": "なにしろ (sentence-initial)",
+      "meaning_en": "after all / you see / it's because"
+    },
+    {
+      "id": "ni-atatte-occasion",
+      "pattern": "V plain non-past / noun + にあたって / にあたり",
+      "meaning_en": "on the occasion of / at the time of (formal)"
+    },
+    {
+      "id": "ni-itaru",
+      "pattern": "Noun + に至る",
+      "meaning_en": "reach / arrive at / come to"
+    },
+    {
+      "id": "ni-itaru-made",
+      "pattern": "Noun + に至るまで",
+      "meaning_en": "even to / all the way to / as far as"
+    },
+    {
+      "id": "ni-kagirazu-not-only",
+      "pattern": "Noun + に限らず",
+      "meaning_en": "not limited to / not only X (but also)"
+    },
+    {
+      "id": "ni-kagitte-only",
+      "pattern": "Noun + に限って",
+      "meaning_en": "of all (things/people/times) / precisely when"
+    },
+    {
+      "id": "ni-kakatte-iru",
+      "pattern": "Noun + にかかっている",
+      "meaning_en": "depends on / hinges on"
+    },
+    {
+      "id": "ni-kakawarazu-regardless",
+      "pattern": "Plain form / noun + にかかわらず",
+      "meaning_en": "regardless of / irrespective of"
+    },
+    {
+      "id": "ni-kotaete-response",
+      "pattern": "Noun + にこたえて",
+      "meaning_en": "in response to / responding to (expectations, requests)"
+    },
+    {
+      "id": "ni-mo-kakawarazu-despite",
+      "pattern": "Plain form + にもかかわらず",
+      "meaning_en": "despite / in spite of / even though"
+    },
+    {
+      "id": "ni-oujite-depending",
+      "pattern": "Noun + に応じて",
+      "meaning_en": "depending on / in response to / in accordance with"
+    },
+    {
+      "id": "ni-sakidatte-prior",
+      "pattern": "V plain / noun + に先立って / に先立ち",
+      "meaning_en": "prior to / in advance of"
+    },
+    {
+      "id": "ni-shiro-ni-seyo",
+      "pattern": "Plain form + にしろ / にせよ",
+      "meaning_en": "even if / whether or not (formal)"
+    },
+    {
+      "id": "ni-shitagatte",
+      "pattern": "Noun + にしたがって / V plain + にしたがって",
+      "meaning_en": "in accordance with / as (X progresses)"
+    },
+    {
+      "id": "ni-shite",
+      "pattern": "Noun + にして",
+      "meaning_en": "at (the point of) / being (X), (emphatic)"
+    },
+    {
+      "id": "ni-shite-mireba",
+      "pattern": "Noun + にしてみれば / にしてみたら",
+      "meaning_en": "from X's perspective / from X's point of view"
+    },
+    {
+      "id": "ni-shite-wa",
+      "pattern": "Noun + にしては",
+      "meaning_en": "for (a) / considering X (surprising)"
+    },
+    {
+      "id": "ni-sotte-along",
+      "pattern": "Noun + に沿って",
+      "meaning_en": "along / in accordance with"
+    },
+    {
+      "id": "ni-suginai",
+      "pattern": "Noun / plain form + にすぎない",
+      "meaning_en": "is nothing more than / merely"
+    },
+    {
+      "id": "ni-terashite",
+      "pattern": "Noun + に照らして",
+      "meaning_en": "in light of / in accordance with"
+    },
+    {
+      "id": "ni-tomonatte-accompany",
+      "pattern": "Noun / V plain + に伴って / に伴い",
+      "meaning_en": "accompanying / along with / as X progresses"
+    },
+    {
+      "id": "ni-tsuki-due-to",
+      "pattern": "Noun + につき",
+      "meaning_en": "due to / because of / per"
+    },
+    {
+      "id": "ni-wataru-span",
+      "pattern": "Noun + にわたって / にわたり / にわたる",
+      "meaning_en": "over / spanning / across (a period or extent)"
+    },
+    {
+      "id": "no-minarazu",
+      "pattern": "Plain form + のみならず",
+      "meaning_en": "not only X but also Y (literary)"
+    },
+    {
+      "id": "no-moto-de",
+      "pattern": "Noun + のもとで / のもとに",
+      "meaning_en": "under (the guidance / condition / auspices of)"
+    },
+    {
+      "id": "nuku-fully-do",
+      "pattern": "Verb ます-stem + 抜く",
+      "meaning_en": "do X to the very end / thoroughly"
+    },
+    {
+      "id": "osore-ga-aru",
+      "pattern": "V plain / noun + の + 恐れがある",
+      "meaning_en": "risk of / fear that (may happen)"
+    },
+    {
+      "id": "sae-sureba-if-only",
+      "pattern": "Verb ます-stem / noun + さえ + conditional",
+      "meaning_en": "if only / as long as (the minimal condition is met)"
+    },
+    {
+      "id": "sai-ni",
+      "pattern": "V plain / noun + の + 際(に)",
+      "meaning_en": "on the occasion of / at the time of (formal)"
+    },
+    {
+      "id": "shidai-de",
+      "pattern": "Noun + 次第で / 次第では",
+      "meaning_en": "depending on / according to"
+    },
+    {
+      "id": "shikamo-moreover",
+      "pattern": "しかも (sentence-initial)",
+      "meaning_en": "moreover / what's more / on top of that"
+    },
+    {
+      "id": "sobakara",
+      "pattern": "Verb plain / V-た form + そばから",
+      "meaning_en": "as soon as / immediately after (with repeated undoing)"
+    },
+    {
+      "id": "sobireru-miss-chance",
+      "pattern": "Verb ます-stem + そびれる",
+      "meaning_en": "miss the chance to / fail to"
+    },
+    {
+      "id": "sou-ni-nai",
+      "pattern": "Verb ます-stem + そうにない / そうもない",
+      "meaning_en": "doesn't look like / there's no sign of"
+    },
+    {
+      "id": "sue-ni-after",
+      "pattern": "V-た form / noun + の + 末(に)",
+      "meaning_en": "after (a long process) / at the end of"
+    },
+    {
+      "id": "ta-tokoro-de",
+      "pattern": "Verb-た form + ところで",
+      "meaning_en": "even if / no matter if (futile effort)"
+    },
+    {
+      "id": "tatte-even-casual",
+      "pattern": "Plain form + (っ)たって",
+      "meaning_en": "even if (casual)"
+    },
+    {
+      "id": "te-kara-denai-to",
+      "pattern": "V-て form + からでないと / からでなければ",
+      "meaning_en": "not until after / unless you first"
+    },
+    {
+      "id": "te-kara-to-iu-mono",
+      "pattern": "V-て form + からというもの",
+      "meaning_en": "ever since / since that time"
+    },
+    {
+      "id": "te-mo-ii-kurai",
+      "pattern": "V-て form + もいいくらい",
+      "meaning_en": "enough to / to the extent that (you could)"
+    },
+    {
+      "id": "te-wa-irarenai",
+      "pattern": "V-て form + (は)いられない",
+      "meaning_en": "can't afford to be (doing X) / can't stay (in state X)"
+    },
+    {
+      "id": "to-areba",
+      "pattern": "Noun / plain form + とあれば",
+      "meaning_en": "if it's (a case of) / if it's for"
+    },
+    {
+      "id": "to-atte",
+      "pattern": "Plain form + とあって",
+      "meaning_en": "because it's / given that it's (special situation)"
+    },
+    {
+      "id": "to-bakari-ni",
+      "pattern": "Plain form / phrase + とばかりに",
+      "meaning_en": "as if to say / seemingly saying"
+    },
+    {
+      "id": "to-itte-without-particular",
+      "pattern": "Plain form + といって / これといって",
+      "meaning_en": "nothing in particular / nothing notable"
+    },
+    {
+      "id": "to-iu-ka",
+      "pattern": "X というか Y",
+      "meaning_en": "or rather / I mean"
+    },
+    {
+      "id": "to-iu-koto-da",
+      "pattern": "Plain form + ということだ",
+      "meaning_en": "I hear that / it means that"
+    },
+    {
+      "id": "to-iu-koto-wa",
+      "pattern": "Plain form + ということは",
+      "meaning_en": "what it means is / so (it follows that)"
+    },
+    {
+      "id": "to-iu-mono-da",
+      "pattern": "Plain form + というものだ",
+      "meaning_en": "that's what X is / that's (the nature of) X"
+    },
+    {
+      "id": "to-iu-mono-dewa-nai",
+      "pattern": "Plain form + というものではない",
+      "meaning_en": "it's not simply (a matter of) / it's not that"
+    },
+    {
+      "id": "to-iu-no-wa",
+      "pattern": "Noun / plain form + というのは",
+      "meaning_en": "what is called / the fact is / the reason is"
+    },
+    {
+      "id": "to-mieru",
+      "pattern": "Plain form + とみえる",
+      "meaning_en": "it seems that / appears to"
+    },
+    {
+      "id": "to-miru-see-as",
+      "pattern": "Plain form + とみる",
+      "meaning_en": "see as / regard as / judge to be"
+    },
+    {
+      "id": "to-mo-naku",
+      "pattern": "Verb dict-form + ともなく / ともなしに",
+      "meaning_en": "unintentionally / without consciously"
+    },
+    {
+      "id": "to-sureba",
+      "pattern": "Plain form + とすれば / とすると / としたら",
+      "meaning_en": "supposing / assuming / if it's the case that"
+    },
+    {
+      "id": "to-wa-ie",
+      "pattern": "Plain form + とはいえ",
+      "meaning_en": "although / that said / even so"
+    },
+    {
+      "id": "to-wa-iu-mono-no",
+      "pattern": "Plain form + とはいうものの",
+      "meaning_en": "that said / although one says"
+    },
+    {
+      "id": "toshite-mo-even-as",
+      "pattern": "Plain form + としても",
+      "meaning_en": "even if / even assuming / even as"
+    },
+    {
+      "id": "tsutsu-aru",
+      "pattern": "Verb ます-stem + つつある",
+      "meaning_en": "in the process of / gradually becoming"
+    },
+    {
+      "id": "tsutsu-while",
+      "pattern": "Verb ます-stem + つつ",
+      "meaning_en": "while doing / although (formal)"
+    },
+    {
+      "id": "ue-ni-in-addition",
+      "pattern": "Plain form + 上に",
+      "meaning_en": "in addition to / on top of (that)"
+    },
+    {
+      "id": "ue-wa-now",
+      "pattern": "V plain + 上は",
+      "meaning_en": "now that / since (formal, implies commitment)"
+    },
+    {
+      "id": "uru-possible",
+      "pattern": "Verb ます-stem + 得る / 得ない",
+      "meaning_en": "is possible / can / is capable of"
+    },
+    {
+      "id": "wa-mochiron",
+      "pattern": "Noun + はもちろん(のこと)",
+      "meaning_en": "not to mention / of course / needless to say"
+    },
+    {
+      "id": "wa-oroka",
+      "pattern": "Noun + はおろか",
+      "meaning_en": "let alone / not to mention"
+    },
+    {
+      "id": "wa-sate-oki",
+      "pattern": "Noun + はさておき",
+      "meaning_en": "setting X aside (formal)"
+    },
+    {
+      "id": "wa-tomokaku",
+      "pattern": "Noun + はともかく(として)",
+      "meaning_en": "setting X aside / putting X aside / regardless of"
+    },
+    {
+      "id": "wo-chuushin-ni-centered",
+      "pattern": "Noun + を中心に(して)",
+      "meaning_en": "centered on / focusing on / mainly"
+    },
+    {
+      "id": "wo-fumaete",
+      "pattern": "Noun + を踏まえて",
+      "meaning_en": "based on / taking into account / in view of"
+    },
+    {
+      "id": "wo-hete",
+      "pattern": "Noun + を経て",
+      "meaning_en": "after going through / via / through (a process)"
+    },
+    {
+      "id": "wo-keiki-ni",
+      "pattern": "Noun + を契機に / を契機として",
+      "meaning_en": "taking X as the opportunity / prompted by"
+    },
+    {
+      "id": "wo-kikkake-ni",
+      "pattern": "Noun / V plain + をきっかけに(して)",
+      "meaning_en": "triggered by / with X as the impetus"
+    },
+    {
+      "id": "wo-komete",
+      "pattern": "Noun + を込めて",
+      "meaning_en": "with (feeling) / putting (feeling) into"
+    },
+    {
+      "id": "wo-motoni-based-on",
+      "pattern": "Noun + をもとに",
+      "meaning_en": "based on / on the basis of"
+    },
+    {
+      "id": "wo-towazu-regardless",
+      "pattern": "Noun + を問わず",
+      "meaning_en": "regardless of / without regard to"
+    },
+    {
+      "id": "wo-tsuujite-through",
+      "pattern": "Noun + を通じて / を通して",
+      "meaning_en": "through / via / throughout (all of)"
+    },
+    {
+      "id": "wo-yoso-ni",
+      "pattern": "Noun + をよそに",
+      "meaning_en": "ignoring / in disregard of"
+    },
+    {
+      "id": "ya-inaya",
+      "pattern": "Verb dict-form + や否や",
+      "meaning_en": "as soon as / the moment that (literary)"
+    },
+    {
+      "id": "yara-yara",
+      "pattern": "Noun + やら + noun + やら",
+      "meaning_en": "things like X and Y (disordered / overwhelming)"
+    },
+    {
+      "id": "yashinai-emphatic",
+      "pattern": "V ます-stem + やしない",
+      "meaning_en": "(emphatic) not at all / definitely not (casual)"
+    },
+    {
+      "id": "you-de-seemingly",
+      "pattern": "Plain form + ようで / ようでいて",
+      "meaning_en": "seemingly X, but actually / looks X but"
+    },
+    {
+      "id": "you-dewa-if-its",
+      "pattern": "Plain form + ようでは",
+      "meaning_en": "if it's like that / at this rate"
+    },
+    {
+      "id": "you-nara-if-looks",
+      "pattern": "Plain form + ようなら(ば)",
+      "meaning_en": "if it looks like / if it appears"
+    },
+    {
+      "id": "you-to-mai-to",
+      "pattern": "V volitional + と + V dict-form/ます-stem + まい(と)",
+      "meaning_en": "whether or not (one does) X"
+    },
+    {
+      "id": "you-to-regardless",
+      "pattern": "Verb volitional + と / ようと",
+      "meaning_en": "regardless of / no matter (what / who / how)"
+    },
+    {
+      "id": "yue-ni-because",
+      "pattern": "Plain form + (が)ゆえに / 故に",
+      "meaning_en": "because / therefore (literary)"
+    },
+    {
+      "id": "zaru-wo-enai",
+      "pattern": "V negative stem + ざるを得ない",
+      "meaning_en": "cannot help but / have no choice but to"
+    },
+    {
+      "id": "zu-jimai",
+      "pattern": "V negative stem + ずじまい",
+      "meaning_en": "ended up not (doing) / didn't manage to"
+    },
+    {
+      "id": "zu-ni-wa-irarenai",
+      "pattern": "V negative stem + ずにはいられない",
+      "meaning_en": "can't help doing / can't stop oneself from"
+    },
+    {
+      "id": "zukume-nothing-but",
+      "pattern": "Noun + ずくめ",
+      "meaning_en": "nothing but / entirely / all X"
+    },
+    {
+      "id": "zutomo-even-without",
+      "pattern": "V negative stem + ずとも",
+      "meaning_en": "even without / even if not"
+    }
+  ],
+  "N1": [
+    {
+      "id": "aro-u-koto-ka",
+      "pattern": "あろうことか (sentence-initial)",
+      "meaning_en": "unbelievably / of all things / to make matters worse"
+    },
+    {
+      "id": "aro-u-tomo",
+      "pattern": "V volitional + とも / あろうとも",
+      "meaning_en": "no matter what / whatever happens"
+    },
+    {
+      "id": "ashikara-zu",
+      "pattern": "あしからず (sentence-final)",
+      "meaning_en": "please don't take it wrong / please excuse (refusal)"
+    },
+    {
+      "id": "ba-sore-made",
+      "pattern": "V ば-form / conditional + それまでだ",
+      "meaning_en": "if X, that's the end / that's all there is to it"
+    },
+    {
+      "id": "bekarazu",
+      "pattern": "V dict-form + べからず / べからざる",
+      "meaning_en": "must not / should not (archaic prohibition)"
+    },
+    {
+      "id": "beku-mo-nai",
+      "pattern": "Verb dict-form + べくもない",
+      "meaning_en": "no way to / cannot possibly"
+    },
+    {
+      "id": "beku-shite",
+      "pattern": "Verb dict-form + べくして",
+      "meaning_en": "inevitably / as one would expect / destined to"
+    },
+    {
+      "id": "de-are-de-are",
+      "pattern": "Noun + であれ + noun + であれ",
+      "meaning_en": "whether X or Y / no matter if X or Y"
+    },
+    {
+      "id": "de-ari-nagara",
+      "pattern": "Noun / na-adj + でありながら",
+      "meaning_en": "while being / even though one is"
+    },
+    {
+      "id": "de-atta-to-shitemo",
+      "pattern": "Plain form + であったとしても",
+      "meaning_en": "even if it were / even assuming that (past hypothetical)"
+    },
+    {
+      "id": "desura",
+      "pattern": "Noun + ですら",
+      "meaning_en": "even (literary variant of さえ)"
+    },
+    {
+      "id": "ga-hayai-ka",
+      "pattern": "V dict-form + が早いか",
+      "meaning_en": "as soon as / the moment that (literary)"
+    },
+    {
+      "id": "ga-sai-go",
+      "pattern": "V-たら / V dict + が最後",
+      "meaning_en": "once X (happens), that's the end / if X, nothing can stop what follows"
+    },
+    {
+      "id": "gatera-while",
+      "pattern": "Verb ます-stem / noun + がてら",
+      "meaning_en": "while (also) / taking the opportunity to"
+    },
+    {
+      "id": "gotoki-like",
+      "pattern": "Noun + ごとき (+ noun)",
+      "meaning_en": "like (a) / such as (literary, often disparaging)"
+    },
+    {
+      "id": "gotoku-as-if",
+      "pattern": "Plain form / noun + の + ごとく",
+      "meaning_en": "just as / like / as if (literary)"
+    },
+    {
+      "id": "gurumi",
+      "pattern": "Noun + ぐるみ",
+      "meaning_en": "whole / entire / collectively (including X)"
+    },
+    {
+      "id": "hiite-wa",
+      "pattern": "ひいては (sentence-initial / mid-sentence)",
+      "meaning_en": "by extension / ultimately / eventually"
+    },
+    {
+      "id": "hitotabi",
+      "pattern": "ひとたび + V + (ば / と / たら)",
+      "meaning_en": "once (X happens)"
+    },
+    {
+      "id": "hodo-no",
+      "pattern": "Noun / plain form + ほどの + noun",
+      "meaning_en": "of such a degree / to the extent of (a)"
+    },
+    {
+      "id": "hoka-naranu",
+      "pattern": "Noun + ほかならぬ + noun",
+      "meaning_en": "none other than / this very (special case)"
+    },
+    {
+      "id": "ikan-ni-yorazu",
+      "pattern": "Noun + (の) + いかんによらず / いかんを問わず / いかんにかかわらず",
+      "meaning_en": "regardless of / irrespective of (formal)"
+    },
+    {
+      "id": "ikan-se-n",
+      "pattern": "いかんせん (sentence-initial / mid-sentence)",
+      "meaning_en": "unfortunately / regrettably / the trouble is"
+    },
+    {
+      "id": "ikkou-ni-nai",
+      "pattern": "いっこうに + V 〜ない",
+      "meaning_en": "not at all / not in the slightest"
+    },
+    {
+      "id": "iwaba",
+      "pattern": "いわば (sentence-initial / mid-sentence)",
+      "meaning_en": "so to speak / as it were"
+    },
+    {
+      "id": "iyashiku-mo",
+      "pattern": "いやしくも (sentence-initial)",
+      "meaning_en": "if at least / if one is truly / given that one is"
+    },
+    {
+      "id": "katagata-combining",
+      "pattern": "V ます-stem / noun + かたがた",
+      "meaning_en": "combining / at the same time / also as"
+    },
+    {
+      "id": "katawara",
+      "pattern": "V plain / noun + の + かたわら",
+      "meaning_en": "while also / alongside (doing)"
+    },
+    {
+      "id": "kitte-no",
+      "pattern": "Noun (group / category) + きっての",
+      "meaning_en": "foremost / best in / most distinguished of"
+    },
+    {
+      "id": "konasu",
+      "pattern": "Verb ます-stem + こなす",
+      "meaning_en": "handle skillfully / master / do expertly"
+    },
+    {
+      "id": "koso-are",
+      "pattern": "Plain form / noun + こそあれ",
+      "meaning_en": "although having / although X is the case"
+    },
+    {
+      "id": "koto-mo-arou-ni",
+      "pattern": "こともあろうに",
+      "meaning_en": "of all things / unbelievably / of all places"
+    },
+    {
+      "id": "koto-nagara",
+      "pattern": "Noun + の + こと + ながら",
+      "meaning_en": "as usual / as expected / as one would expect"
+    },
+    {
+      "id": "koto-nashi-ni",
+      "pattern": "V dict-form + ことなしに",
+      "meaning_en": "without doing / without even"
+    },
+    {
+      "id": "ma-no-atari-ni",
+      "pattern": "Noun + を + 目の当たりにする",
+      "meaning_en": "witness / see with one's own eyes"
+    },
+    {
+      "id": "made-da",
+      "pattern": "V dict-form + までだ / までのことだ",
+      "meaning_en": "(I'll) just / I'll simply X (if needed)"
+    },
+    {
+      "id": "made-mo-naku",
+      "pattern": "V dict-form + までもなく",
+      "meaning_en": "without even needing to / not even requiring"
+    },
+    {
+      "id": "made-no-koto-da",
+      "pattern": "V-た form + までのことだ",
+      "meaning_en": "all I did was / it was simply because"
+    },
+    {
+      "id": "mai-ka-wonder",
+      "pattern": "V plain / noun + ではまいか / ではあるまいか",
+      "meaning_en": "I wonder if / isn't it possibly"
+    },
+    {
+      "id": "majiki-unacceptable",
+      "pattern": "V dict-form + まじき + noun",
+      "meaning_en": "unacceptable / unbecoming / should not"
+    },
+    {
+      "id": "manzara-de-mo-nai",
+      "pattern": "まんざら + plain form + でもない",
+      "meaning_en": "not entirely / not completely (negation hedged)"
+    },
+    {
+      "id": "mekasu",
+      "pattern": "Noun + めかす",
+      "meaning_en": "hint at / show a look of"
+    },
+    {
+      "id": "mo-kamawa-zu",
+      "pattern": "Noun / plain form + も構わず",
+      "meaning_en": "without caring about / regardless of (formal)"
+    },
+    {
+      "id": "mo-nan-tomo-nai",
+      "pattern": "i-adj 〜くもなんともない / na-adj + でもなんでもない",
+      "meaning_en": "not even slightly / not at all"
+    },
+    {
+      "id": "mo-saru-koto-nagara",
+      "pattern": "Noun + もさることながら",
+      "meaning_en": "not to mention / while X is also (true)"
+    },
+    {
+      "id": "mono-wo-if-only",
+      "pattern": "Plain form + ものを",
+      "meaning_en": "if only / you should have (regret)"
+    },
+    {
+      "id": "n-bakari",
+      "pattern": "V ない-stem + んばかり(に)",
+      "meaning_en": "as if about to / looking as if"
+    },
+    {
+      "id": "n-ga-tame",
+      "pattern": "V ない-stem + んがため(に)",
+      "meaning_en": "in order to / for the purpose of (literary)"
+    },
+    {
+      "id": "n-to-bakari-ni",
+      "pattern": "Verb volitional + ん + とばかりに",
+      "meaning_en": "as if to say / as if about to"
+    },
+    {
+      "id": "n-to-suru",
+      "pattern": "Verb volitional + んとする",
+      "meaning_en": "about to / trying to / on the verge of (literary)"
+    },
+    {
+      "id": "nagara-mo",
+      "pattern": "V ます-stem / i-adj / noun + ながらも",
+      "meaning_en": "although / even while / despite"
+    },
+    {
+      "id": "nagara-ni",
+      "pattern": "Noun / V stem + ながらに(して)",
+      "meaning_en": "while / in (the state of) / from the start"
+    },
+    {
+      "id": "nagara-no",
+      "pattern": "Noun + ながらの + noun",
+      "meaning_en": "in its original state of / traditional / just like"
+    },
+    {
+      "id": "nai-de-mo-nai",
+      "pattern": "V ない-form + でもない",
+      "meaning_en": "not that I don't / it's not impossible to"
+    },
+    {
+      "id": "nai-dewa-okanai",
+      "pattern": "V ない-form + ではおかない",
+      "meaning_en": "will not fail to / will inevitably"
+    },
+    {
+      "id": "naku-shite-wa",
+      "pattern": "Noun + なくして(は)",
+      "meaning_en": "without / unable to X without"
+    },
+    {
+      "id": "naku-te-nan-de-arou",
+      "pattern": "i-adj 〜くて / na-adj + で + なんであろう",
+      "meaning_en": "if not X, what else / what else could it be but X"
+    },
+    {
+      "id": "nara-iza-shirazu",
+      "pattern": "Noun / plain form + ならいざ知らず",
+      "meaning_en": "if it were X, I wouldn't know / X might be one thing but"
+    },
+    {
+      "id": "nara-mada-shimo",
+      "pattern": "Noun / plain form + ならまだしも",
+      "meaning_en": "if it were at least X (that would be OK, but)"
+    },
+    {
+      "id": "narade-wa-no",
+      "pattern": "Noun + ならでは(の)",
+      "meaning_en": "unique to / distinctive of / only X has"
+    },
+    {
+      "id": "nari-as-soon-as",
+      "pattern": "V dict-form + なり",
+      "meaning_en": "as soon as / right after (literary)"
+    },
+    {
+      "id": "nari-nari",
+      "pattern": "Noun/V + なり + noun/V + なり",
+      "meaning_en": "either X or Y / whether X or Y"
+    },
+    {
+      "id": "nari-ni-in-own-way",
+      "pattern": "Noun + なりに / なりの",
+      "meaning_en": "in one's own way / in the manner suited to"
+    },
+    {
+      "id": "naritomo",
+      "pattern": "Noun + なりとも",
+      "meaning_en": "at least / whatever / even just"
+    },
+    {
+      "id": "nashi-ni-without",
+      "pattern": "Noun + なしに(は)",
+      "meaning_en": "without / unless"
+    },
+    {
+      "id": "ni-aki-tarazu",
+      "pattern": "Noun / plain form + に飽き足らず",
+      "meaning_en": "not content with / not satisfied with (and seeking more)"
+    },
+    {
+      "id": "ni-ari-gachi",
+      "pattern": "Noun + にありがち",
+      "meaning_en": "common to / typical of (often with negative nuance)"
+    },
+    {
+      "id": "ni-atte",
+      "pattern": "Noun + にあって",
+      "meaning_en": "in / at / during (formal literary)"
+    },
+    {
+      "id": "ni-hoka-naranai",
+      "pattern": "Noun + に他ならない",
+      "meaning_en": "is nothing but / is exactly / is none other than"
+    },
+    {
+      "id": "ni-itatte-wa",
+      "pattern": "Noun + に至っては",
+      "meaning_en": "when it comes to / as for (extreme case)"
+    },
+    {
+      "id": "ni-kakawaru",
+      "pattern": "Noun + に関わる",
+      "meaning_en": "involves / affects / concerns (seriously)"
+    },
+    {
+      "id": "ni-kangamite",
+      "pattern": "Noun + に鑑みて",
+      "meaning_en": "in view of / considering"
+    },
+    {
+      "id": "ni-kataku-nai",
+      "pattern": "Noun / V dict + に難くない",
+      "meaning_en": "easy to imagine / not hard to"
+    },
+    {
+      "id": "ni-matsuwaru",
+      "pattern": "Noun + にまつわる",
+      "meaning_en": "related to / concerning / surrounding"
+    },
+    {
+      "id": "ni-mo-hodo-ga-aru",
+      "pattern": "Noun / V plain + にもほどがある",
+      "meaning_en": "there's a limit to / (X) goes too far"
+    },
+    {
+      "id": "ni-mo-mashite",
+      "pattern": "Noun + にもまして",
+      "meaning_en": "more than / even more than (emphatic)"
+    },
+    {
+      "id": "ni-nazoraete",
+      "pattern": "Noun + になぞらえて",
+      "meaning_en": "likening to / comparing to (metaphorically)"
+    },
+    {
+      "id": "ni-nottotte",
+      "pattern": "Noun + に則って / に則り",
+      "meaning_en": "in accordance with / according to (rules, customs)"
+    },
+    {
+      "id": "ni-sakigakete",
+      "pattern": "Noun + に先駆けて",
+      "meaning_en": "ahead of / before (others)"
+    },
+    {
+      "id": "ni-shite-hajimete",
+      "pattern": "Noun + にして初めて",
+      "meaning_en": "only at / not until one is (X) / for someone of X's level"
+    },
+    {
+      "id": "ni-soku-shite",
+      "pattern": "Noun + に即して / に即した",
+      "meaning_en": "in accordance with / based on / in line with"
+    },
+    {
+      "id": "ni-soui-nai",
+      "pattern": "Plain form + に相違ない",
+      "meaning_en": "no doubt / certainly / I'm sure"
+    },
+    {
+      "id": "ni-taenai",
+      "pattern": "Verb dict / noun + に堪えない",
+      "meaning_en": "unbearable / can't bear to / not worth"
+    },
+    {
+      "id": "ni-taeru",
+      "pattern": "Verb dict / noun + に堪える",
+      "meaning_en": "can bear / is worth (X-ing)"
+    },
+    {
+      "id": "ni-tari-nai",
+      "pattern": "Noun / V dict-form + に足りない",
+      "meaning_en": "not worth / insufficient for / unworthy of"
+    },
+    {
+      "id": "ni-taru",
+      "pattern": "Verb dict-form / noun + に足る",
+      "meaning_en": "worth / sufficient to / deserving of"
+    },
+    {
+      "id": "ni-teihyou-ga-aru",
+      "pattern": "Noun + に定評がある",
+      "meaning_en": "is well-known for / has a solid reputation for"
+    },
+    {
+      "id": "ni-wa-oyoba-nai",
+      "pattern": "V dict / noun + には及ばない",
+      "meaning_en": "no need to / not necessary to / not up to"
+    },
+    {
+      "id": "no-itari",
+      "pattern": "Noun (emotion) + の至り",
+      "meaning_en": "the height of (an emotion) / extremely"
+    },
+    {
+      "id": "no-kiwami",
+      "pattern": "Noun + の極み",
+      "meaning_en": "the height of / the ultimate / extreme"
+    },
+    {
+      "id": "no-ue-nai",
+      "pattern": "i-adj / na-adj + この上ない",
+      "meaning_en": "utmost / supreme / nothing could be more"
+    },
+    {
+      "id": "nomi-only",
+      "pattern": "Noun / V plain + のみ",
+      "meaning_en": "only / just (literary)"
+    },
+    {
+      "id": "nuki-de",
+      "pattern": "Noun + 抜きで / 抜きでは / 抜きに",
+      "meaning_en": "without (X) / leaving out"
+    },
+    {
+      "id": "oose-ru",
+      "pattern": "Verb ます-stem + おおせる",
+      "meaning_en": "succeed in completing / manage to do fully"
+    },
+    {
+      "id": "ori-ni",
+      "pattern": "V plain / noun + の + 折(に)",
+      "meaning_en": "on the occasion of / when"
+    },
+    {
+      "id": "oyoba-zu-nagara",
+      "pattern": "及ばずながら",
+      "meaning_en": "although my humble effort may fall short / to the best of my ability"
+    },
+    {
+      "id": "sanagara",
+      "pattern": "Noun / plain form + さながら",
+      "meaning_en": "just like / as if / veritable"
+    },
+    {
+      "id": "sono-mono",
+      "pattern": "Noun + そのもの",
+      "meaning_en": "(X) itself / the very essence of"
+    },
+    {
+      "id": "tada-de-sae",
+      "pattern": "ただでさえ",
+      "meaning_en": "even normally / already (in an unmodified state)"
+    },
+    {
+      "id": "tara-kiri-ga-nai",
+      "pattern": "V-たら + きりがない",
+      "meaning_en": "there's no end to / (if you list X) it would be endless"
+    },
+    {
+      "id": "tari-mo-shinai",
+      "pattern": "V た + り + もしない",
+      "meaning_en": "doesn't even do / not even X"
+    },
+    {
+      "id": "tari-tomo",
+      "pattern": "Number + counter + たりとも + negative",
+      "meaning_en": "not even one / not even a single"
+    },
+    {
+      "id": "taru-mono-as-x",
+      "pattern": "Noun + たる者",
+      "meaning_en": "as a (proper) X, one should / one who is X"
+    },
+    {
+      "id": "taru-yuen",
+      "pattern": "Noun + たるゆえん",
+      "meaning_en": "the reason for being / what makes (X) an X"
+    },
+    {
+      "id": "te-habakaranai",
+      "pattern": "V-て form + はばからない",
+      "meaning_en": "does not hesitate to / declares openly"
+    },
+    {
+      "id": "te-mae",
+      "pattern": "V plain / noun + の + 手前",
+      "meaning_en": "in view of / out of consideration for / for the sake of appearance"
+    },
+    {
+      "id": "te-mi-se-ru",
+      "pattern": "V-て form + みせる",
+      "meaning_en": "will definitely do / I'll show you (determination)"
+    },
+    {
+      "id": "te-shikarubeki",
+      "pattern": "V-て form + しかるべき",
+      "meaning_en": "should be (fittingly) / ought to be"
+    },
+    {
+      "id": "te-yamanai",
+      "pattern": "V-て form + やまない",
+      "meaning_en": "never stop / can't help (feeling / doing)"
+    },
+    {
+      "id": "to-aimatte",
+      "pattern": "Noun + と相まって",
+      "meaning_en": "combined with / together with (producing X effect)"
+    },
+    {
+      "id": "to-atte-wa",
+      "pattern": "Plain form / noun + とあっては",
+      "meaning_en": "if it's (a case of) / given that it is"
+    },
+    {
+      "id": "to-iedomo",
+      "pattern": "Plain form + といえども",
+      "meaning_en": "although / even though (literary)"
+    },
+    {
+      "id": "to-itta-tokoro-da",
+      "pattern": "Number / noun + といったところだ",
+      "meaning_en": "about / approximately / around"
+    },
+    {
+      "id": "to-iwazu-to-iwazu",
+      "pattern": "Noun + といわず + noun + といわず",
+      "meaning_en": "whether X or Y / all over / throughout"
+    },
+    {
+      "id": "to-minasu",
+      "pattern": "Noun / plain form + とみなす",
+      "meaning_en": "regard as / consider as / deem to be"
+    },
+    {
+      "id": "to-nareba-if-comes-to",
+      "pattern": "Plain form + となれば",
+      "meaning_en": "if it comes to / in the event that"
+    },
+    {
+      "id": "to-naru-to-when-comes",
+      "pattern": "Plain form + となると",
+      "meaning_en": "when it comes to / if it's a matter of"
+    },
+    {
+      "id": "to-oboshii",
+      "pattern": "Plain form + とおぼしい / とおぼしき",
+      "meaning_en": "seems to be / presumed to be"
+    },
+    {
+      "id": "to-omoi-kiya",
+      "pattern": "Plain form + と思いきや",
+      "meaning_en": "but contrary to expectation / I thought but"
+    },
+    {
+      "id": "to-sareru",
+      "pattern": "Plain form + とされる / とされている",
+      "meaning_en": "is considered / is said to be"
+    },
+    {
+      "id": "to-shita-tokoro-de",
+      "pattern": "Plain form + としたところで",
+      "meaning_en": "even if we assume / even for"
+    },
+    {
+      "id": "to-wa",
+      "pattern": "Plain form + とは",
+      "meaning_en": "to think that / I didn't expect that / the fact that"
+    },
+    {
+      "id": "to-wa-urahara-ni",
+      "pattern": "Noun / plain form + とは裏腹に",
+      "meaning_en": "contrary to / in contrast to (expectation vs reality)"
+    },
+    {
+      "id": "to-yara",
+      "pattern": "Noun / plain form + とやら",
+      "meaning_en": "some kind of / (I hear) something like"
+    },
+    {
+      "id": "tokoro-wo",
+      "pattern": "V plain / adj + ところを",
+      "meaning_en": "(although) at / while / in the middle of (polite apology)"
+    },
+    {
+      "id": "tomo-arou",
+      "pattern": "Noun + ともあろう + noun",
+      "meaning_en": "of all people / someone as prominent as"
+    },
+    {
+      "id": "tomo-nareba",
+      "pattern": "Noun / V plain + ともなれば",
+      "meaning_en": "when one becomes / when it comes to being"
+    },
+    {
+      "id": "tou-no",
+      "pattern": "当の + noun",
+      "meaning_en": "the very (person/thing) in question / the X in question"
+    },
+    {
+      "id": "u-mono-nara",
+      "pattern": "Verb volitional + ものなら",
+      "meaning_en": "if one were to X / if you dare to X"
+    },
+    {
+      "id": "u-ni-mo",
+      "pattern": "Verb volitional + にも",
+      "meaning_en": "even if one tried to / even attempting to"
+    },
+    {
+      "id": "wo-hikiai-ni",
+      "pattern": "Noun + を引き合いに (出して)",
+      "meaning_en": "citing as an example / drawing a comparison to"
+    },
+    {
+      "id": "wo-kaerimi-zu",
+      "pattern": "Noun + を顧みず",
+      "meaning_en": "without regard to / disregarding"
+    },
+    {
+      "id": "wo-kagiri-ni",
+      "pattern": "Noun + を限りに",
+      "meaning_en": "with X being the last / as of X (final)"
+    },
+    {
+      "id": "wo-kanete",
+      "pattern": "Noun + を兼ねて",
+      "meaning_en": "serving (as both) / combined with"
+    },
+    {
+      "id": "wo-kawakiri-ni",
+      "pattern": "Noun + を皮切りに(して)",
+      "meaning_en": "starting with / beginning with"
+    },
+    {
+      "id": "wo-kinjienai",
+      "pattern": "Noun (emotion) + を禁じ得ない",
+      "meaning_en": "cannot suppress (an emotion) / can't help feeling"
+    },
+    {
+      "id": "wo-kiwameru",
+      "pattern": "Noun + を極める",
+      "meaning_en": "reach the extreme of / master / be in the height of"
+    },
+    {
+      "id": "wo-mae-ni-shite",
+      "pattern": "Noun + を前にして",
+      "meaning_en": "in front of / facing / on the verge of"
+    },
+    {
+      "id": "wo-mono-to-mo-sezu",
+      "pattern": "Noun + をものともせず(に)",
+      "meaning_en": "braving / undaunted by / in defiance of"
+    },
+    {
+      "id": "wo-motte",
+      "pattern": "Noun + をもって",
+      "meaning_en": "by means of / with / as of (formal)"
+    },
+    {
+      "id": "wo-oite",
+      "pattern": "Noun + をおいて (+ negative)",
+      "meaning_en": "other than / except for (no one else but)"
+    },
+    {
+      "id": "wo-shirime-ni",
+      "pattern": "Noun + を尻目に",
+      "meaning_en": "disregarding / paying no heed to"
+    },
+    {
+      "id": "wo-yogi-naku-sareru",
+      "pattern": "Noun + を余儀なくされる",
+      "meaning_en": "be forced to / have no choice but to"
+    },
+    {
+      "id": "ya-literary",
+      "pattern": "Verb dict-form + や / や否や",
+      "meaning_en": "at the moment of / as soon as (literary)"
+    },
+    {
+      "id": "yoshi-mi",
+      "pattern": "Noun + のよしみで",
+      "meaning_en": "for the sake of / by virtue of the connection"
+    },
+    {
+      "id": "you-ni-mo-nai",
+      "pattern": "V volitional + にも + V potential negative",
+      "meaning_en": "can't (do X) even if one wanted to"
+    },
+    {
+      "id": "yue-no",
+      "pattern": "Noun + (が)ゆえの / ゆえの + noun",
+      "meaning_en": "stemming from / due to (attributive)"
+    },
+    {
+      "id": "zu-mogana",
+      "pattern": "V negative stem + ずもがな",
+      "meaning_en": "unnecessary / better left unsaid"
+    },
+    {
+      "id": "zu-ni-wa-okanai",
+      "pattern": "V negative stem + ずにはおかない",
+      "meaning_en": "will not leave without doing / inevitably will"
+    },
+    {
+      "id": "zu-ni-wa-sumanai",
+      "pattern": "V negative stem + ずにはすまない / ないではすまない",
+      "meaning_en": "can't get by without / must inevitably do"
+    }
+  ]
+}
