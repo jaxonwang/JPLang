@@ -1,12 +1,12 @@
 [
   {
-    "level": "N5",
-    "body_chars": 3933,
-    "vocab_total": 700,
-    "vocab_covered": 700,
+    "level": "N2",
+    "body_chars": 9477,
+    "vocab_total": 1846,
+    "vocab_covered": 1846,
     "vocab_missing": [],
-    "grammar_total": 77,
-    "grammar_covered": 77,
+    "grammar_total": 149,
+    "grammar_covered": 149,
     "grammar_missing": []
   }
 ]
