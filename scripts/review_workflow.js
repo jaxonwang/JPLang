@@ -45,7 +45,7 @@ Determine, for the UNION of all ${lv} articles:
 - readability: briefly judge whether the prose reads naturally.
 
 Be rigorous and literal about substring matching — trust the deterministic checker output where available. Return the structured object.`
-  return agent(prompt, { label: `review:${lv}`, phase: 'Review', schema: REVIEW_SCHEMA, agentType: 'Explore' })
+  return agent(prompt, { label: `review:${lv}`, phase: 'Review', schema: REVIEW_SCHEMA })
 }))
 
 return results.filter(Boolean)

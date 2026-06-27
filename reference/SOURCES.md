@@ -16,3 +16,11 @@
 OpenSubtitles skews toward conversational/drama register, so N1 "core" leans toward
 high-frequency spoken words (incl. crime-drama vocabulary). This is a documented,
 reproducible signal, used only to rank which N1 words are most worth covering.
+
+## Data-quality corrections applied
+- `n3_vocab.csv` had one corrupt row `発生）,発生）` (a stray full-width paren leaked from the
+  tanos→CSV conversion). Corrected in place to `発生,はっせい`. A handful of other rows carry a
+  part-of-speech annotation in the reading column (e.g. `うん,（感）`, `はい,（感）`); the real word is
+  in the surface column, so these match correctly and were left as-is.
+- After de-duplicating exact duplicate rows, the effective covered counts are N5=697 and N2=1844
+  (others unchanged).
