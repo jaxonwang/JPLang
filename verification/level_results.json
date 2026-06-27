@@ -1,0 +1,86 @@
+[
+  {
+    "level": "N5",
+    "n_articles": 6,
+    "vocab_total": 697,
+    "vocab_covered": 697,
+    "vocab_missing": [],
+    "grammar_total": 77,
+    "grammar_testable": 77,
+    "grammar_structural": [],
+    "grammar_covered": 77,
+    "grammar_missing": [],
+    "missing_files": [],
+    "too_long": {},
+    "list_flags": {}
+  },
+  {
+    "level": "N4",
+    "n_articles": 6,
+    "vocab_total": 649,
+    "vocab_covered": 649,
+    "vocab_missing": [],
+    "grammar_total": 89,
+    "grammar_testable": 83,
+    "grammar_structural": [
+      "Verb → causative form",
+      "Plain-form clause + Noun",
+      "Verb → passive form",
+      "Verb → potential form",
+      "Verb → passive form (honorific usage)",
+      "Verb → volitional form"
+    ],
+    "grammar_covered": 83,
+    "grammar_missing": [],
+    "missing_files": [],
+    "too_long": {},
+    "list_flags": {}
+  },
+  {
+    "level": "N3",
+    "n_articles": 16,
+    "vocab_total": 1835,
+    "vocab_covered": 1835,
+    "vocab_missing": [],
+    "grammar_total": 130,
+    "grammar_testable": 129,
+    "grammar_structural": [
+      "Verb → causative-passive form"
+    ],
+    "grammar_covered": 129,
+    "grammar_missing": [],
+    "missing_files": [],
+    "too_long": {},
+    "list_flags": {}
+  },
+  {
+    "level": "N2",
+    "n_articles": 16,
+    "vocab_total": 1844,
+    "vocab_covered": 1844,
+    "vocab_missing": [],
+    "grammar_total": 149,
+    "grammar_testable": 149,
+    "grammar_structural": [],
+    "grammar_covered": 149,
+    "grammar_missing": [],
+    "missing_files": [],
+    "too_long": {},
+    "list_flags": {}
+  },
+  {
+    "level": "N1",
+    "n_articles": 5,
+    "vocab_total": 500,
+    "vocab_covered": 500,
+    "vocab_missing": [],
+    "grammar_total": 150,
+    "grammar_testable": 150,
+    "grammar_structural": [],
+    "grammar_covered": 150,
+    "grammar_missing": [],
+    "missing_files": [],
+    "too_long": {},
+    "list_flags": {}
+  }
+]
