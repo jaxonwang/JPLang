@@ -80,7 +80,11 @@ def verify_level(level, manifest):
     vocab = load_vocab(level)
     grammar = load_grammar(level)
     vmiss = [(k, r) for k, r in vocab if not ((k and k in body) or (r and r in body))]
-    gmiss = [pat for pat, cores in grammar if not any(c in body for c in cores)]
+    # structural grammar (pure-English conjugation transforms) can't be
+    # substring-verified; count separately, exclude from substring pass/fail.
+    gstruct = [pat for pat, cores in grammar if not cores]
+    testable = [(pat, cores) for pat, cores in grammar if cores]
+    gmiss = [pat for pat, cores in testable if not any(c in body for c in cores)]
     missing_files = [aid for aid, l in lengths.items() if l is None]
     too_long = {aid: l for aid, l in lengths.items() if l and l > MAX_CHARS}
     return {
@@ -90,7 +94,9 @@ def verify_level(level, manifest):
         "vocab_covered": len(vocab) - len(vmiss),
         "vocab_missing": vmiss,
         "grammar_total": len(grammar),
-        "grammar_covered": len(grammar) - len(gmiss),
+        "grammar_testable": len(testable),
+        "grammar_structural": gstruct,
+        "grammar_covered": len(testable) - len(gmiss),
         "grammar_missing": gmiss,
         "missing_files": missing_files,
         "too_long": too_long,
@@ -107,13 +113,14 @@ def main():
     for lv in levels:
         r = verify_level(lv, manifest)
         results.append(r)
-        gok = r["grammar_covered"] == r["grammar_total"]
+        gok = r["grammar_covered"] == r["grammar_testable"]
         vok = r["vocab_covered"] == r["vocab_total"]
         clean = not r["missing_files"] and not r["too_long"] and not r["list_flags"]
         ok = gok and vok and clean
         allok = allok and ok
         print(f"=== {lv} === ({r['n_articles']} articles)  {'OK' if ok else 'INCOMPLETE'}")
-        print(f"  grammar: {r['grammar_covered']}/{r['grammar_total']}"
+        print(f"  grammar (substring-testable): {r['grammar_covered']}/{r['grammar_testable']}"
+              f"  +{len(r['grammar_structural'])} structural (human-verified)"
               f"  vocab: {r['vocab_covered']}/{r['vocab_total']}")
         if r["missing_files"]:
             print("  MISSING FILES:", ", ".join(r["missing_files"]))

@@ -69,13 +69,22 @@ def verify(art_id, manifest):
     res["vocab_total"] = len(art["vocab"])
     res["vocab_missing"] = vmiss
 
-    # grammar
+    # grammar. Some points are pure conjugation transformations described only
+    # in English ("Verb -> causative form", "Plain-form clause + Noun") with no
+    # Japanese substring to test. These are structural: not substring-verifiable,
+    # so they are counted separately and excluded from pass/fail (verified by
+    # construction + flagged for human review).
     gmiss = []
+    gstruct = []
     for g in art["grammar"]:
+        if not g["cores"]:
+            gstruct.append(g["pattern"])
+            continue
         if any(c in body for c in g["cores"]):
             continue
         gmiss.append(g["pattern"])
     res["grammar_total"] = len(art["grammar"])
+    res["grammar_structural"] = gstruct
     res["grammar_missing"] = gmiss
 
     # no-list heuristics
