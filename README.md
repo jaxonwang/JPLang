@@ -75,7 +75,8 @@ human review rather than claimed as a substring match — see the coverage repor
 | Vocabulary (N5–N1) | [Bluskyo/JLPT_Vocabulary](https://github.com/Bluskyo/JLPT_Vocabulary) (from tanos.co.uk) | per repo |
 | Word frequency | [hermitdave/FrequencyWords](https://github.com/hermitdave/FrequencyWords) (OpenSubtitles 2018) | MIT |
 
-One corrupt source row (`発生）` with a stray paren) was corrected to `発生` and documented.
+Two malformed source surfaces were corrected and documented: `発生）` (stray paren) → `発生`, and
+`楽む` (impossible okurigana for たのしむ) → `楽しむ`. See [`reference/SOURCES.md`](reference/SOURCES.md).
 
 ## How it was built (two workflows, as requested)
 

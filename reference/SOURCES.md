@@ -22,5 +22,14 @@ reproducible signal, used only to rank which N1 words are most worth covering.
   tanos→CSV conversion). Corrected in place to `発生,はっせい`. A handful of other rows carry a
   part-of-speech annotation in the reading column (e.g. `うん,（感）`, `はい,（感）`); the real word is
   in the surface column, so these match correctly and were left as-is.
+- `n4_vocab.csv` had one row with a malformed surface `楽む,たのしむ` — the verb たのしむ is always
+  written 楽しむ (the okurigana し is obligatory); `楽む` is a spelling no native uses. Corrected in
+  place to `楽しむ,たのしむ` (reading unchanged, so coverage counts are unaffected) and propagated to
+  `manifest.json` / `assignments.json`. This differs from valid older okurigana variants the lists
+  do keep (e.g. `落す`, `起す`, `集る`), which are real, attestable surface forms and were left as-is.
+- `n2_vocab.csv` had one fully corrupt row `あひら,あひら` (both surface and reading the non-word
+  `あひら`, misplaced alphabetically between あたりまえ and あちらこちら). The intended word is あひる
+  (家鴨, "duck"). Corrected in place to `あひる,あひる` and propagated to `manifest.json` /
+  `assignments.json`; the one article using it (N2-01) was updated to あひる.
 - After de-duplicating exact duplicate rows, the effective covered counts are N5=697 and N2=1844
   (others unchanged).
